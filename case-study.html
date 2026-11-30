@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case Study: George W. Bush, Harken Energy, and Jackson Stephens — The Lombardi Method</title>
+<meta name="description" content="A close reading of one Mark Lombardi narrative structure: what he selected, how he directed his lines, how he qualified them, and what he left off the sheet.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<style>
+  .diagram { width: 100%; height: auto; display: block; }
+  .diagram text { font-family: var(--sans); font-size: 11px; fill: var(--ink); }
+  .diagram .arc { fill: none; stroke: var(--ink-2); stroke-width: 1.2; stroke-linecap: round; }
+  .diagram .arc--dashed { stroke-dasharray: 7 5; }
+  .diagram .arc--red { stroke: var(--rust); }
+  .diagram .name { paint-order: stroke; stroke: var(--paper-lift); stroke-width: 4px; stroke-linejoin: round; }
+  .diagram .anno { fill: var(--rust); font-family: var(--serif); font-style: italic; font-size: 12px; }
+  .diagram .mark { fill: var(--paper-lift); stroke: var(--ink); stroke-width: 1.4; stroke-linejoin: round; }
+  .diagram .mark--person { fill: var(--ink); }
+  .diagram g.node, .diagram g.edge { transition: opacity 0.18s ease; }
+  .diagram.is-focused g.node, .diagram.is-focused g.edge { opacity: 0.16; }
+  .diagram.is-focused g.node.is-lit, .diagram.is-focused g.edge.is-lit { opacity: 1; }
+  .diagram .hit { fill: transparent; }
+  .diagram .key { font-family: var(--sans); font-size: 10.5px; fill: var(--ink-3); letter-spacing: 0.04em; }
+  .plate-frame { border: 1px solid var(--ink); background: var(--paper-lift); padding: clamp(10px, 2vw, 22px); box-shadow: 3px 3px 0 rgba(23, 21, 15, 0.07); }
+  .claim-list { list-style: none; margin: 0; padding: 0; font-size: 0.95rem; }
+  .claim-list li { display: grid; grid-template-columns: 1.6rem 1fr; gap: 8px; padding: 8px 0; border-bottom: 1px dotted var(--rule); }
+  .claim-list .x { color: var(--rust); font-family: var(--sans); font-size: 0.8rem; }
+  sup a { text-decoration: none; color: var(--rust); font-family: var(--sans); font-size: 0.7em; }
+</style>
+</head>
+<body>
+
+<header class="masthead">
+  <div class="shell">
+    <div class="masthead__inner">
+      <a class="masthead__mark" href="index.html"><b>The Lombardi Method</b> <span>Journal</span></a>
+      <div class="masthead__est">An education in seeing connections</div>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="index.html">Cover</a>
+      <a href="method.html">The Method</a>
+      <a href="case-study.html" aria-current="page">Case Study</a>
+      <a href="workshop.html">Workshop</a>
+      <a href="blog.html">Dispatches</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="shell post-head">
+    <p class="label label--rust">Plate I · A single artwork, read closely</p>
+    <h1>George W. Bush, Harken Energy, and Jackson Stephens, ca. 1979–90</h1>
+    <div class="post-meta">
+      <span>Mark Lombardi, graphite on paper</span>
+      <span>From the series <em>Narrative Structures</em></span>
+      <span>Reading time 14 min</span>
+    </div>
+  </div>
+
+  <section class="shell section" style="padding-top: 26px;">
+    <div class="two-col">
+      <div class="prose">
+        <p>By the time he made this sheet, Lombardi had already trained himself into a particular kind of attention. He read the business pages the way other people read novels — for plot, for recurring characters, for the moment when a name that appeared in one story turns up, years later, in another. Then he drew what he had found: names as marks, relationships as arcs, and beside the whole thing the dates that prove the drawing is about a period and not a permanent state of affairs.</p>
+
+        <p>The subject is a run of Texas and Arkansas business dealings that had been reported on for years, and which resurfaced in the American press through the 1990s: an oil company that George W. Bush had been involved in, a board seat at another, an offshore drilling concession, financing arranged through Little Rock, and, at the edge of the sheet, a Houston businessman, James R. Bath, who had once put money into Bush's first oil company and who, for a period, represented the interests of the bin Laden family in the United States.</p>
+
+        <p>What makes the drawing worth studying is not the allegation it might seem to support. It is the discipline with which Lombardi keeps the difference between a documented relationship and a suggestive one visible on the page.</p>
+      </div>
+
+      <div>
+        <div class="margin-note">
+          <p><span class="label">The sheet</span><strong>George W. Bush, Harken Energy, and Jackson Stephens, ca. 1979–90.</strong> Graphite on paper. One of the <em>Narrative Structures</em>, begun in the early 1990s.</p>
+          <p>Reproduced — in detail — on the cover of <em>Mark Lombardi: Global Networks</em> (Independent Curators International, 2003), the catalogue for the exhibition curated by Robert Hobbs that travelled to nine museums between 2003 and 2005.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell section" style="padding-top: 0;">
+    <div class="section-head">
+      <h2>The structure, schematically</h2>
+      <span class="num">Fig. 3</span>
+    </div>
+
+    <figure class="figure" style="margin: 0;">
+      <div class="plate-frame">
+        <svg id="plateDiagram" class="diagram" viewBox="0 0 640 420" role="img" aria-labelledby="plateTitle plateDesc">
+          <title id="plateTitle">Schematic reconstruction of a Lombardi narrative structure</title>
+          <desc id="plateDesc">Eight nodes for people, companies and an event, joined by seven curved lines; three are dashed to show reported rather than recorded relationships. Point at a name to isolate its links.</desc>
+
+          <defs>
+            <filter id="pencilPlate" x="-10%" y="-10%" width="120%" height="120%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="12" result="n"/>
+              <feDisplacementMap in="SourceGraphic" in2="n" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+            <marker id="pEnd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M1,1 L9,5 L1,9" fill="none" stroke="#3d392e" stroke-width="1.3"/>
+            </marker>
+            <marker id="pBoth" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M1,1 L9,5 L1,9" fill="none" stroke="#3d392e" stroke-width="1.3"/>
+            </marker>
+          </defs>
+
+          <text x="20" y="26" class="name" style="font-family: Spectral, serif; font-style: italic; font-size: 14px;">Narrative structure: a schematic reading, ca. 1979–90</text>
+          <line x1="20" y1="36" x2="620" y2="36" stroke="#17150f" stroke-width="0.8"/>
+
+          <g filter="url(#pencilPlate)">
+            <g class="edge" data-a="family" data-b="bath">
+              <path class="arc arc--dashed" d="M70,290 Q60,200 120,130" marker-end="url(#pEnd)"/>
+              <text class="name" x="92" y="208">represented</text>
+            </g>
+            <g class="edge" data-a="bath" data-b="arbusto">
+              <path class="arc arc--dashed" d="M120,130 Q175,80 250,60" marker-end="url(#pEnd)"/>
+              <text class="name" x="180" y="76">investment, 1979</text>
+              <text class="anno" x="150" y="104">$50,000, reported</text>
+            </g>
+            <g class="edge" data-a="bush" data-b="arbusto">
+              <path class="arc" d="M300,200 Q300,120 250,60" marker-end="url(#pEnd)"/>
+              <text class="name" x="316" y="132">founder</text>
+            </g>
+            <g class="edge" data-a="bush" data-b="harken">
+              <path class="arc" d="M300,200 Q380,150 450,120" marker-start="url(#pBoth)" marker-end="url(#pBoth)"/>
+              <text class="name" x="378" y="176">board seat · stock loan</text>
+            </g>
+            <g class="edge" data-a="stephens" data-b="harken">
+              <path class="arc arc--dashed" d="M500,330 Q520,230 450,120" marker-end="url(#pEnd)"/>
+              <text class="name" x="500" y="262">financing</text>
+            </g>
+            <g class="edge" data-a="stephens" data-b="bcci">
+              <path class="arc arc--dashed" d="M500,330 Q430,360 330,350" marker-end="url(#pEnd)"/>
+              <text class="name" x="423" y="374">reported dealings</text>
+            </g>
+            <g class="edge" data-a="harken" data-b="bahrain">
+              <path class="arc" d="M450,120 Q540,140 560,220" marker-end="url(#pEnd)"/>
+              <text class="name" x="528" y="142">offshore concession, 1989</text>
+            </g>
+          </g>
+
+          <!-- nodes -->
+          <g class="node" data-node="family">
+            <rect class="hit" x="45" y="265" width="50" height="50"/>
+            <rect class="mark" x="62" y="282" width="16" height="16"/>
+            <text class="name" x="95" y="316" text-anchor="middle">bin Laden family interests</text>
+          </g>
+
+          <g class="node" data-node="bath">
+            <circle class="hit" cx="120" cy="130" r="24"/>
+            <circle class="mark mark--person" cx="120" cy="130" r="5.5"/>
+            <text class="name" x="134" y="134">J. R. Bath</text>
+          </g>
+
+          <g class="node" data-node="arbusto">
+            <rect class="hit" x="225" y="35" width="50" height="50"/>
+            <rect class="mark" x="242" y="52" width="16" height="16"/>
+            <text class="name" x="250" y="42" text-anchor="middle">Arbusto Energy</text>
+          </g>
+
+          <g class="node" data-node="bush">
+            <circle class="hit" cx="300" cy="200" r="24"/>
+            <circle class="mark mark--person" cx="300" cy="200" r="5.5"/>
+            <text class="name" x="314" y="204">G. W. Bush</text>
+          </g>
+
+          <g class="node" data-node="harken">
+            <rect class="hit" x="425" y="95" width="50" height="50"/>
+            <rect class="mark" x="442" y="112" width="16" height="16"/>
+            <text class="name" x="450" y="102" text-anchor="middle">Harken Energy</text>
+          </g>
+
+          <g class="node" data-node="bahrain">
+            <path class="hit" d="M535,195 L560,220 L535,245 L510,220 Z" fill="transparent"/>
+            <path class="mark" d="M552,212 L560,220 L552,228 L544,220 Z"/>
+            <text class="name" x="548" y="258" text-anchor="end">Bahrain concession</text>
+          </g>
+
+          <g class="node" data-node="stephens">
+            <rect class="hit" x="475" y="305" width="50" height="50"/>
+            <rect class="mark" x="492" y="322" width="16" height="16"/>
+            <text class="name" x="500" y="352" text-anchor="middle">Stephens Inc.</text>
+          </g>
+
+          <g class="node" data-node="bcci">
+            <rect class="hit" x="305" y="325" width="50" height="50"/>
+            <rect class="mark" x="322" y="342" width="16" height="16"/>
+            <text class="name" x="330" y="372" text-anchor="middle">BCCI</text>
+          </g>
+
+          <!-- key -->
+          <g transform="translate(20,380)">
+            <circle cx="6" cy="6" r="4.5" fill="#17150f"/>
+            <text class="key" x="16" y="10">individual</text>
+            <rect x="84" y="0" width="12" height="12" fill="#fbf7ee" stroke="#17150f" stroke-width="1.3"/>
+            <text class="key" x="102" y="10">organisation</text>
+            <path d="M196,0 L202,6 L196,12 L190,6 Z" fill="none" stroke="#17150f" stroke-width="1.3"/>
+            <text class="key" x="208" y="10">event</text>
+            <line x1="266" y1="6" x2="300" y2="6" stroke="#3d392e" stroke-width="1.2"/>
+            <text class="key" x="306" y="10">recorded</text>
+            <line x1="372" y1="6" x2="406" y2="6" stroke="#3d392e" stroke-width="1.2" stroke-dasharray="6 4"/>
+            <text class="key" x="412" y="10">reported</text>
+            <text class="key" x="480" y="10">point at a name to isolate its links</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption class="figcap" style="max-width: 78ch;"><b>Fig. 3</b> A schematic reconstruction, drawn for this journal — not a reproduction of Lombardi's sheet. Nodes and links follow relationships reported in the published accounts listed at the end of this page; a line records that a relationship was reported, not that it was wrongful.</figcaption>
+    </figure>
+  </section>
+
+  <section class="shell section">
+    <div class="section-head">
+      <h2>Four decisions on the sheet</h2>
+      <span class="num">How it was drawn</span>
+    </div>
+
+    <article class="step">
+      <div class="step__num">01<small>Selection</small></div>
+      <div class="step__body">
+        <h2>What enters the drawing at all</h2>
+        <p>Lombardi drew companies, banks, individuals, agencies, and occasionally a single transaction large enough to hold a thread together. He did not draw the whole of any life. A reader looking for the full biography of any name on the sheet will not find it, and is not meant to: the node exists to carry relationships, and a name that carries nothing is left out.</p>
+        <p>The selection is where the argument begins. Include the bank and the diagram says the bank mattered. Omit the regulator and the diagram says regulation did not. Both may be defensible — but they are claims, and they should be answerable in the caption.</p>
+      </div>
+    </article>
+
+    <article class="step">
+      <div class="step__num">02<small>Direction</small></div>
+      <div class="step__body">
+        <h2>Which way the arrow points</h2>
+        <p>An arrowhead is a sentence: <em>lent to</em>, <em>acquired</em>, <em>appointed</em>, <em>paid</em>. Where the record describes an exchange in both directions — a loan that is also a shareholding — Lombardi used two heads, or bent the line so the reciprocity was visible. He was careful with direction in a way that readers often miss: reversing an arrow turns a creditor into a debtor.</p>
+      </div>
+    </article>
+
+    <article class="step">
+      <div class="step__num">03<small>Qualification</small></div>
+      <div class="step__body">
+        <h2>The difference a dashed line makes</h2>
+        <p>Not every relationship is equally strong in the record. One is a court judgment; another is a sentence in a newspaper quoting an unnamed source. Lombardi registered that difference in the drawing itself — the density of the line, the interruption in it, and the small red notations he reserved for the hardest facts. Robert Hobbs has described those red marks as court judgments and dollar amounts: <em>"That is verifiable information."</em></p>
+        <p>The lesson is portable even if you never use red: decide what your two or three levels of certainty are, invent a mark for each, and put the key on the sheet where a reader can find it.</p>
+      </div>
+    </article>
+
+    <article class="step">
+      <div class="step__num">04<small>Omission</small></div>
+      <div class="step__body">
+        <h2>What is left off, and left visibly off</h2>
+        <p>Lombardi's sheets have empty regions. A cluster of dense incident sits at one side and a long arc crosses an almost blank field to reach a name that would otherwise float free. Those spaces are not failures of composition; they are where the record was thin, and he let them stay thin.</p>
+        <p>The most important omission in a drawing like this one is interpretive: the connection between two names may be documented, and the meaning of that connection may not be. A sheet can show that money and a board seat met in the same company without drawing the conclusion that a favour was traded. That conclusion belongs in the caption — written, argued, and exposed to disagreement.</p>
+      </div>
+    </article>
+  </section>
+
+  <section class="shell section">
+    <div class="two-col">
+      <div>
+        <div class="box box--watch" style="margin-top: 0;">
+          <p class="label">What the drawing does not claim</p>
+          <p>A line on a Lombardi sheet is a citation, not a verdict. It records that a relationship between two names appears in a document he read. It does not record that the relationship was improper, that a law was broken, or that one party intended anything at all.</p>
+          <p>Where this journal's schematic is dashed, the underlying relationship was <em>reported</em> — in a newspaper, a book, or a filing — rather than established in a court. Dashed lines are the drawing's way of saying "this is what the record says so far".</p>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>The inquiry of October 2001</h3>
+        <p>Five weeks after the attacks of 11 September 2001, an FBI agent contacted the Whitney Museum of American Art, where ten of Lombardi's drawings were held, asking for a reproduction of <em>BCCI-ICIC &amp; FAB, 1972–1991 (4th Version)</em> — or, failing that, to see the work itself. The agent was tracing the financial networks around Osama bin Laden, and had found that an artist had already drawn a version of them.</p>
+        <p>The episode is usually told as an irony: the artist who died in March 2000, unread by the institutions he mapped, became a source for an investigation. It is more useful as a lesson about the method. What the agent wanted was not Lombardi's opinion. It was the citations — the indexed, dated, sourced relationships the drawing had made visible. A drawing built that way can be read by someone who does not share the artist's politics, which is precisely what makes it evidence rather than rhetoric.</p>
+        <p>It also sets the limit. Federal investigators did not treat the sheet as proof of anything; they treated it as a map of where to look. That is what a diagram is for.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="shell">
+    <div class="callout">
+      <p>Read the sheet as a research tool, then build one: <em>eight names, seven lines, every line sourced.</em></p>
+      <a class="btn btn--rust" href="workshop.html">Open the worktable</a>
+    </div>
+  </div>
+
+  <section class="shell section" id="sources">
+    <div class="section-head">
+      <h2>Sources &amp; further reading</h2>
+      <span class="num">Notes</span>
+    </div>
+    <div class="two-col">
+      <div class="prose" style="font-size: 0.95rem;">
+        <ol>
+          <li>Robert Hobbs and Judith Richards, <em>Mark Lombardi: Global Networks</em> (New York: Independent Curators International, 2003). The catalogue of the travelling exhibition curated by Hobbs; source for the account of the red notations, the FBI inquiry, and Lombardi's own description of how the charts began.</li>
+          <li>Roberta Smith, <a href="https://www.nytimes.com/2000/03/25/arts/mark-lombardi-48-an-artist-who-was-inspired-by-scandals.html">"Mark Lombardi, 48, an Artist Who Was Inspired by Scandals"</a>, <em>The New York Times</em>, 25 March 2000.</li>
+          <li>Joshua Glenn, <a href="https://archive.boston.com/news/globe/ideas/articles/2003/12/07/conspiracy_so_immense/">"Conspiracy so immense"</a>, <em>The Boston Globe</em>, 7 December 2003 — the article that noted the one-step connection between George W. Bush and Osama bin Laden in the drawing's network.</li>
+          <li><a href="https://www.npr.org/templates/story/story.php?storyId=1487185">"The 'Conspiracy' Art of Mark Lombardi"</a>, NPR, 1 November 2003, including Robert Hobbs on the federal interest in the drawings.</li>
+          <li>The Museum of Modern Art, <a href="https://www.moma.org/artists/22980">artist page and collection holdings</a>. Twenty drawings are in the collection; ten are at the Whitney Museum of American Art.</li>
+        </ol>
+        <p style="font-size: 0.86rem; color: var(--ink-2); font-style: italic;">This page is a teaching reading, not an investigative report. It repeats relationships as they appear in the published sources above and in contemporaneous business reporting; it makes no independent findings, and nothing on this page should be read as an allegation of wrongdoing by any person or institution named.</p>
+      </div>
+      <div>
+        <div class="margin-note">
+          <p><span class="label">Where to look next</span>Lombardi's other sheets follow the same logic through different paperwork: the Bank of Credit and Commerce International; the World Finance Corporation of Florida; Nugan Hand; the Banco Nazionale del Lavoro; the savings-and-loan collapses of the 1980s.</p>
+          <p>The point of the series is that the method is indifferent to the subject's fame. Any institution with filings will do.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="colophon shell">
+  <div>
+    <h2>About this journal</h2>
+    <p>An independent, non-commercial study project on research-based drawing, built after the practice of Mark Lombardi (1951–2000). Not affiliated with the artist's estate or any museum.</p>
+  </div>
+  <div>
+    <h2>Reproduction</h2>
+    <p>The diagram above is a schematic drawn for this journal. It is not a reproduction of the artwork and is not to scale; consult the 2003 catalogue for the sheet itself.</p>
+  </div>
+  <div>
+    <h2>Colophon</h2>
+    <p>Set in Spectral and Archivo. Drawn in SVG. No analytics, no cookies, no accounts.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var svg = document.getElementById('plateDiagram');
+  if (!svg) return;
+  var nodes = svg.querySelectorAll('g.node');
+  var edges = svg.querySelectorAll('g.edge');
+
+  function clear() {
+    svg.classList.remove('is-focused');
+    for (var i = 0; i < nodes.length; i++) nodes[i].classList.remove('is-lit');
+    for (var j = 0; j < edges.length; j++) edges[j].classList.remove('is-lit');
+  }
+
+  Array.prototype.forEach.call(nodes, function (node) {
+    var id = node.getAttribute('data-node');
+    node.addEventListener('pointerenter', function () {
+      clear();
+      svg.classList.add('is-focused');
+      node.classList.add('is-lit');
+      Array.prototype.forEach.call(edges, function (edge) {
+        var a = edge.getAttribute('data-a');
+        var b = edge.getAttribute('data-b');
+        if (a !== id && b !== id) return;
+        edge.classList.add('is-lit');
+        var otherId = a === id ? b : a;
+        var other = svg.querySelector('g.node[data-node="' + otherId + '"]');
+        if (other) other.classList.add('is-lit');
+      });
+    });
+    node.addEventListener('pointerleave', clear);
+  });
+})();
+</script>
+
+</body>
+</html>

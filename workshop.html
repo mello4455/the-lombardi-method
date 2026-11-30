@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Workshop — The Lombardi Method</title>
+<meta name="description" content="A worktable for building a narrative structure of your own: choose a subject, add actors, draw only sourced connections, and export the sheet.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="shell">
+    <div class="masthead__inner">
+      <a class="masthead__mark" href="index.html"><b>The Lombardi Method</b> <span>Journal</span></a>
+      <div class="masthead__est">An education in seeing connections</div>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="index.html">Cover</a>
+      <a href="method.html">The Method</a>
+      <a href="case-study.html">Case Study</a>
+      <a href="workshop.html" aria-current="page">Workshop</a>
+      <a href="blog.html">Dispatches</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="shell post-head" style="border-bottom: 1px solid var(--ink);">
+    <p class="label label--rust">The Workshop · A worktable</p>
+    <h1 style="max-width: 26ch;">Build a network you can defend</h1>
+    <div class="post-meta">
+      <span>Choose a subject</span>
+      <span>Name its actors</span>
+      <span>Draw only what you can cite</span>
+      <span>Saves in this browser</span>
+    </div>
+  </div>
+
+  <section class="shell" style="padding-top: 22px; padding-bottom: 10px;">
+    <div class="prose" style="max-width: 72ch;">
+      <p>This is a worktable, not a toy. You cannot add a line without saying what the relationship is, and you cannot finish without noticing how many of your actors have a source beside them. Work small: eight to twelve names will hold more argument than forty.</p>
+    </div>
+  </section>
+
+  <section class="shell" style="padding-bottom: 46px;">
+    <div class="ws">
+
+      <div>
+        <div class="ws-bar">
+          <div class="ws-bar__group">
+            <button type="button" class="chip is-active" data-mode="move">Select &amp; move</button>
+            <button type="button" class="chip" data-mode="connect">Draw connection</button>
+          </div>
+          <div class="ws-bar__group">
+            <div class="ws-zoom" aria-label="Zoom">
+              <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+              <span id="zoom-level">1.0×</span>
+              <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+            </div>
+            <button type="button" class="btn btn--ghost" id="export-svg">Export .svg</button>
+          </div>
+        </div>
+
+        <div class="sheet-wrap">
+          <svg id="sheet" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet" aria-label="Your narrative structure">
+            <defs>
+              <style>
+                .node__shape { fill: #fbf7ee; stroke: #17150f; stroke-width: 1.5; stroke-linejoin: round; }
+                .node--person .node__shape { fill: #17150f; }
+                .node__label { font-family: Archivo, Helvetica, Arial, sans-serif; font-size: 15px; fill: #17150f; paint-order: stroke; stroke: #fbf7ee; stroke-width: 4px; stroke-linejoin: round; }
+                .node__halo { fill: none; stroke: #94382a; stroke-width: 1.2; stroke-dasharray: 3 4; }
+                .node__halo--slate { stroke: #33505f; }
+                .edge__line { fill: none; stroke: #3d392e; stroke-width: 1.25; stroke-linecap: round; }
+                .edge.is-selected .edge__line { stroke: #94382a; stroke-width: 1.9; }
+                .edge--dashed .edge__line { stroke-dasharray: 7 5; }
+                .edge__label { font-family: Archivo, Helvetica, Arial, sans-serif; font-size: 12.5px; fill: #3d392e; text-anchor: middle; paint-order: stroke; stroke: #fbf7ee; stroke-width: 5px; stroke-linejoin: round; }
+                .edge.is-selected .edge__label { fill: #94382a; }
+                .sheet-title { font-family: Spectral, Georgia, serif; font-size: 17px; font-style: italic; fill: #3d392e; }
+              </style>
+              <marker id="m-end-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M1,1 L9,5 L1,9" fill="none" stroke="#3d392e" stroke-width="1.4"/>
+              </marker>
+              <marker id="m-start-ink" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M9,1 L1,5 L9,9" fill="none" stroke="#3d392e" stroke-width="1.4"/>
+              </marker>
+              <marker id="m-end-rust" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M1,1 L9,5 L1,9" fill="none" stroke="#94382a" stroke-width="1.5"/>
+              </marker>
+              <marker id="m-start-rust" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M9,1 L1,5 L9,9" fill="none" stroke="#94382a" stroke-width="1.5"/>
+              </marker>
+            </defs>
+
+            <rect width="1000" height="700" fill="#fbf7ee"/>
+            <text id="sheet-title" class="sheet-title" x="40" y="46">Untitled study</text>
+            <text id="sheet-sub" class="sheet-title" x="40" y="68" style="font-size:13px"></text>
+            <line x1="40" y1="82" x2="960" y2="82" stroke="#17150f" stroke-width="0.8"/>
+
+            <g id="graph"></g>
+
+            <g id="empty">
+              <text x="500" y="332" text-anchor="middle" class="sheet-title" style="font-size:15px;fill:rgba(23,21,15,.45)">Choose a starter on the right, or add an actor to begin.</text>
+              <text x="500" y="358" text-anchor="middle" class="sheet-title" style="font-size:13px;fill:rgba(23,21,15,.32)">Every line needs a verb and a source. Everything else is decoration.</text>
+            </g>
+
+            <text x="40" y="676" style="font-family:Archivo,Helvetica,sans-serif;font-size:10.5px;letter-spacing:2px;fill:rgba(23,21,15,.42)">THE LOMBARDI METHOD · WORKSHOP SHEET</text>
+          </svg>
+          <p class="sheet-hint" id="hint">Click a name to edit it. Drag to move it. Click a curved line to change its verb, its direction, or its line weight.</p>
+        </div>
+      </div>
+
+      <aside class="dossier">
+
+        <div class="dossier__block">
+          <h2>Start</h2>
+          <label class="field">
+            <span>Load a starter sheet</span>
+            <select id="preset">
+              <option value="">Choose a worked example…</option>
+              <option value="container">The shipping container, 1956–68</option>
+              <option value="composite">A composite specimen (invented)</option>
+            </select>
+          </label>
+          <p style="margin:8px 0 10px; font-size:0.82rem; color:var(--ink-2); font-style:italic;">Starters are scaffolding, not evidence: check every line yourself before you cite it.</p>
+          <button type="button" class="btn btn--ghost" id="clear-sheet" style="width:100%; justify-content:center;">Clear sheet</button>
+        </div>
+
+        <div class="dossier__block">
+          <h2>The study</h2>
+          <label class="field">
+            <span>Subject</span>
+            <input type="text" id="subject" placeholder="The fire hydrant on my street" autocomplete="off">
+          </label>
+          <label class="field">
+            <span>Period</span>
+            <input type="text" id="period" placeholder="ca. 1998–2011" autocomplete="off">
+          </label>
+          <p class="label" style="margin:14px 0 6px;">Subject prompts</p>
+          <div class="ws-bar__group">
+            <button type="button" class="chip" data-prompt="An ordinary object">Object</button>
+            <button type="button" class="chip" data-prompt="A building">Place</button>
+            <button type="button" class="chip" data-prompt="A company">Company</button>
+            <button type="button" class="chip" data-prompt="An event">Event</button>
+            <button type="button" class="chip" data-prompt="A public figure">Person</button>
+          </div>
+        </div>
+
+        <div class="dossier__block">
+          <h2>Add an actor</h2>
+          <form id="node-form" autocomplete="off">
+            <label class="field">
+              <span>Name</span>
+              <input type="text" id="node-name" placeholder="Who or what" required>
+            </label>
+            <div class="row2">
+              <label class="field">
+                <span>Kind</span>
+                <select id="node-kind">
+                  <option value="person">Individual</option>
+                  <option value="org">Organisation</option>
+                  <option value="event">Event</option>
+                  <option value="document">Document</option>
+                </select>
+              </label>
+              <label class="field">
+                <span>Source</span>
+                <input type="text" id="node-source" placeholder="Filing, p. 4" autocomplete="off">
+              </label>
+            </div>
+            <button type="submit" class="btn" style="width:100%; justify-content:center;">Add to the sheet</button>
+          </form>
+        </div>
+
+        <div class="dossier__block">
+          <h2>Actors on the sheet</h2>
+          <ul class="entity-list" id="entity-list"></ul>
+        </div>
+
+        <div class="dossier__block" id="selection-block">
+          <h2>Selected</h2>
+          <div id="selection">
+            <p class="reading" style="margin:0;">Nothing selected. Click a name or a line.</p>
+          </div>
+        </div>
+
+        <div class="dossier__block">
+          <h2>The reading</h2>
+          <div class="reading" id="reading"></div>
+          <button type="button" class="btn btn--ghost" id="copy-caption" style="width:100%; justify-content:center; margin-top:10px;">Copy caption</button>
+        </div>
+
+        <div class="dossier__block">
+          <h2>Notation</h2>
+          <ul class="legend">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5" fill="#17150f"/></svg>
+              individual
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="3" width="10" height="10" fill="none" stroke="#17150f" stroke-width="1.4"/></svg>
+              organisation
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8,1 L15,8 L8,15 L1,8 Z" fill="none" stroke="#17150f" stroke-width="1.4"/></svg>
+              event
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="5" width="12" height="7" fill="none" stroke="#17150f" stroke-width="1.4"/></svg>
+              document
+            </li>
+            <li>
+              <svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true"><line x1="2" y1="8" x2="22" y2="8" stroke="#3d392e" stroke-width="1.2"/></svg>
+              a record states it
+            </li>
+            <li>
+              <svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true"><line x1="2" y1="8" x2="22" y2="8" stroke="#3d392e" stroke-width="1.2" stroke-dasharray="5 4"/></svg>
+              a report alleges it
+            </li>
+          </ul>
+        </div>
+
+        <div class="dossier__block">
+          <h2>Five checks before you call it finished</h2>
+          <ul class="checklist">
+            <li><input type="checkbox" id="c1"><label for="c1"><span>Every line has a verb you could put in a sentence.</span></label></li>
+            <li><input type="checkbox" id="c2"><label for="c2"><span>Every dashed line says "reported", not "fact".</span></label></li>
+            <li><input type="checkbox" id="c3"><label for="c3"><span>Every actor has a source beside it.</span></label></li>
+            <li><input type="checkbox" id="c4"><label for="c4"><span>The page can be read in one sitting.</span></label></li>
+            <li><input type="checkbox" id="c5"><label for="c5"><span>The title carries a date range.</span></label></li>
+          </ul>
+        </div>
+
+      </aside>
+    </div>
+  </section>
+
+  <div class="shell">
+    <div class="callout">
+      <p>The sheet lives in this browser only. When it is finished, export the <em>.svg</em> and keep it with your notes.</p>
+      <a class="btn btn--ghost" href="method.html">Back to the five steps</a>
+    </div>
+  </div>
+
+  <section class="shell section">
+    <div class="section-head">
+      <h2>How to use the worktable</h2>
+      <span class="num">Instructions</span>
+    </div>
+    <div class="two-col">
+      <div class="prose" style="font-size:0.98rem;">
+        <h3>1 · Set the study</h3>
+        <p>Give the sheet a subject and a period. Both appear in the title line of the drawing and in the caption, because a network without a date is a claim about permanence.</p>
+        <h3>2 · Name the actors</h3>
+        <p>Add each person, organisation, event or document. The source field is not optional in spirit: if you cannot fill it, leave it visibly empty and come back to it. The reading panel counts what is still unsourced.</p>
+        <h3>3 · Draw the connections</h3>
+        <p>Switch to <em>Draw connection</em>, click one name and then the other, and write the verb in the panel. Choose a solid line for what a document states, a dashed line for what a report alleges, and set the direction to the one the money, obligation or authority actually travelled.</p>
+        <h3>4 · Compose</h3>
+        <p>Drag names until no line passes through a third name. Twelve nodes with air between them beat forty in a knot. Use the zoom controls to work on a crowded sheet.</p>
+        <h3>5 · Read it back</h3>
+        <p>The reading panel describes what you have made, counts your sources, and writes a caption. If the description does not sound like an argument, the sheet is not finished yet.</p>
+      </div>
+      <div>
+        <div class="margin-note">
+          <p><span class="label">A warning about the tool</span>The worktable makes it easy to draw a relationship and hard to source one, which is the opposite of how research works. Treat every line you add in thirty seconds as a note to yourself, not as a finding.</p>
+          <p>Nothing here is uploaded, tracked or saved anywhere but this browser's own storage.</p>
+        </div>
+        <div class="margin-note" style="margin-top:26px;">
+          <p><span class="label">Exporting</span>The <em>.svg</em> file carries its own styles and opens in any browser, in Illustrator, or in a drawing program. Keep it beside the notes it came from.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="colophon shell">
+  <div>
+    <h2>About this journal</h2>
+    <p>An independent, non-commercial study project on research-based drawing, built after the practice of Mark Lombardi (1951–2000). Not affiliated with the artist's estate or any museum.</p>
+  </div>
+  <div>
+    <h2>The tool</h2>
+    <p>Your sheet is stored in this browser's local storage. Clearing site data, or using a private window, will erase it. Export the <em>.svg</em> to keep it.</p>
+  </div>
+  <div>
+    <h2>Colophon</h2>
+    <p>Set in Spectral and Archivo. Drawn in SVG. No analytics, no cookies, no accounts.</p>
+  </div>
+</footer>
+
+<script src="js/workshop.js"></script>
+
+</body>
+</html>

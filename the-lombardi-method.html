@@ -1,0 +1,1822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lombardi Method — An Education in Seeing Connections</title>
+<meta name="description" content="A study journal on turning research into a drawing: five steps, a case study of a Mark Lombardi narrative structure, a workshop for building your own network of documented connections, and dispatches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f4efe4;--paper-lift:#fbf7ee;--paper-deep:#e8e0cd;--ink:#17150f;--ink-2:#3d392e;--ink-3:rgba(23,21,15,.55);--rule:rgba(23,21,15,.24);--rule-soft:rgba(23,21,15,.12);--rust:#94382a;--slate:#33505f;--serif:"Spectral","Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;--sans:"Archivo","Helvetica Neue",Helvetica,Arial,sans-serif;--max:1180px}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background-color:var(--paper);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body::before{content:"";position:fixed;inset:0;z-index:9000;pointer-events:none;opacity:.05;mix-blend-mode:multiply;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23g)' opacity='0.55'/%3E%3C/svg%3E")}
+img,svg{max-width:100%}
+a{color:var(--ink);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;text-decoration-color:var(--rule)}
+a:hover{color:var(--rust);text-decoration-color:var(--rust)}
+p{margin:0 0 1.05em}
+::selection{background:rgba(148,56,42,.18)}
+.page[hidden]{display:none !important}
+.shell{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,60px)}
+.label{font-family:var(--sans);font-size:.66rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-2);margin:0 0 10px}
+.label--rust{color:var(--rust)}
+.small{font-family:var(--sans);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.rule{height:1px;background:var(--rule);border:0;margin:0}
+.masthead{border-bottom:1px solid var(--ink);background:linear-gradient(180deg,rgba(255,255,255,.4),rgba(255,255,255,0))}
+.masthead__inner{display:flex;align-items:baseline;justify-content:space-between;gap:24px;padding-top:16px}
+.masthead__mark{display:inline-flex;align-items:baseline;gap:10px;font-family:var(--serif);font-size:clamp(.95rem,1.9vw,1.2rem);letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--ink);white-space:nowrap}
+.masthead__mark:hover{color:var(--ink)}
+.masthead__mark b{font-weight:600}
+.masthead__mark span{font-size:.7em;letter-spacing:.28em;color:var(--rust)}
+.masthead__est{font-family:var(--sans);font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
+.nav{display:flex;flex-wrap:wrap;gap:clamp(10px,2vw,26px);padding:12px 0 11px;border-top:1px solid var(--rule-soft);margin-top:12px}
+.nav a{font-family:var(--sans);font-size:.66rem;letter-spacing:.17em;text-transform:uppercase;text-decoration:none;color:var(--ink-2);position:relative}
+.nav a:hover{color:var(--rust)}
+.nav a[aria-current="page"]{color:var(--ink)}
+.nav a[aria-current="page"]::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:2px;background:var(--rust)}
+.cover{padding:clamp(34px,6vw,76px) 0 clamp(26px,4vw,46px)}
+.cover__grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(26px,4vw,60px);align-items:end}
+.cover__kicker{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.cover__kicker::after{content:"";flex:1;height:1px;background:var(--rule)}
+.display{font-size:clamp(2.5rem,7vw,4.9rem);line-height:.95;letter-spacing:-.028em;font-weight:400;margin:0 0 .28em;text-wrap:balance}
+.display em{font-style:italic;color:var(--rust)}
+.dek{font-size:clamp(1.02rem,1.7vw,1.22rem);font-style:italic;color:var(--ink-2);max-width:34ch;margin:0 0 22px}
+.cover__meta{display:flex;flex-wrap:wrap;gap:8px 20px;border-top:1px solid var(--rule);padding-top:12px;font-family:var(--sans);font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+.plate-svg{display:block;width:100%;height:auto}
+.plate-svg text{font-family:var(--sans);font-size:11px;letter-spacing:.04em;fill:var(--ink)}
+.figure{margin:0}
+.figcap{margin-top:10px;padding-top:8px;border-top:1px solid var(--rule-soft);font-size:.86rem;font-style:italic;color:var(--ink-2);line-height:1.5}
+.figcap b{font-family:var(--sans);font-style:normal;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin-right:6px}
+.section{padding:clamp(30px,5vw,56px) 0}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;border-top:1px solid var(--ink);padding-top:10px;margin-bottom:clamp(20px,3vw,34px)}
+.section-head h2{margin:0;font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:400;letter-spacing:-.012em}
+.section-head .num{font-family:var(--sans);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--rust)}
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.prose{max-width:68ch}
+.prose>p:first-of-type::first-letter{float:left;font-size:3.1em;line-height:.82;padding:.06em .1em 0 0;color:var(--rust)}
+.prose h3{font-size:1.14rem;font-weight:600;letter-spacing:-.005em;margin:1.9em 0 .5em}
+.prose ul,.prose ol{padding-left:1.1em;margin:0 0 1.1em}
+.prose li{margin-bottom:.45em}
+.prose blockquote{margin:1.7em 0;padding:2px 0 2px 20px;border-left:2px solid var(--rust);font-style:italic;color:var(--ink-2)}
+.prose blockquote cite{display:block;margin-top:8px;font-family:var(--sans);font-style:normal;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.margin-note{font-size:.88rem;line-height:1.55;color:var(--ink-2);border-top:1px solid var(--ink);padding-top:10px}
+.margin-note p:last-child{margin-bottom:0}
+.toc{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule)}
+.toc li{border-bottom:1px solid var(--rule)}
+.toc a{display:grid;grid-template-columns:3.1rem minmax(0,1fr) auto;gap:14px;align-items:baseline;padding:16px 0 14px;text-decoration:none;color:inherit}
+.toc a:hover .toc__title{color:var(--rust)}
+.toc__num{font-family:var(--sans);font-size:.7rem;letter-spacing:.18em;color:var(--rust)}
+.toc__title{font-size:1.1rem;letter-spacing:-.01em}
+.toc__title small{display:block;font-family:var(--serif);font-size:.92rem;color:var(--ink-2);margin-top:2px}
+.toc__meta{font-family:var(--sans);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
+.step{display:grid;grid-template-columns:clamp(54px,9vw,118px) minmax(0,1fr);gap:clamp(16px,4vw,44px);padding:clamp(24px,4vw,40px) 0;border-top:1px solid var(--rule)}
+.step__num{font-family:var(--sans);font-size:clamp(1.5rem,3vw,2.1rem);font-weight:400;line-height:1;color:var(--rust);letter-spacing:.02em}
+.step__num small{display:block;margin-top:8px;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3)}
+.step h2{font-size:clamp(1.5rem,3vw,2rem);font-weight:400;letter-spacing:-.015em;margin:0 0 4px}
+.step__sub{font-style:italic;color:var(--ink-2);margin:0 0 16px}
+.step__body{max-width:64ch}
+.box{border:1px solid var(--rule);background:rgba(255,255,255,.34);padding:16px 18px;margin:20px 0 0;font-size:.94rem;max-width:64ch}
+.box p:last-child{margin-bottom:0}
+.box--do{border-left:3px solid var(--rust)}
+.box--watch{border-left:3px solid var(--slate)}
+.box .label{margin-bottom:6px}
+.callout{border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);padding:clamp(22px,3vw,32px) 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px;align-items:center}
+.callout p{margin:0;font-size:clamp(1.05rem,2vw,1.35rem);max-width:46ch}
+.callout p em{color:var(--rust)}
+.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--sans);font-size:.68rem;font-weight:500;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--paper-lift);background:var(--ink);border:1px solid var(--ink);padding:11px 18px;border-radius:0;cursor:pointer;transition:background .15s ease,color .15s ease}
+.btn:hover{background:var(--rust);border-color:var(--rust);color:#fff}
+.btn--ghost{background:transparent;color:var(--ink)}
+.btn--ghost:hover{background:var(--ink);color:var(--paper-lift)}
+.btn--rust{background:var(--rust);border-color:var(--rust)}
+.btn--rust:hover{background:var(--ink);border-color:var(--ink)}
+.btn:disabled{opacity:.4;cursor:default}
+.chip{font-family:var(--sans);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-2);background:transparent;border:1px solid var(--rule);border-radius:999px;padding:7px 13px;cursor:pointer}
+.chip:hover{border-color:var(--ink);color:var(--ink)}
+.chip.is-active{background:var(--ink);border-color:var(--ink);color:var(--paper-lift)}
+.ws{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);gap:clamp(16px,3vw,30px);align-items:start}
+.ws-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.ws-bar__group{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ws-zoom{display:inline-flex;align-items:center;gap:4px;border:1px solid var(--rule);padding:2px}
+.ws-zoom button{font-family:var(--sans);font-size:.8rem;line-height:1;width:26px;height:24px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.ws-zoom button:hover{background:var(--paper-deep)}
+.ws-zoom span{font-family:var(--sans);font-size:.62rem;letter-spacing:.1em;color:var(--ink-3);padding:0 4px;min-width:34px;text-align:center}
+.sheet-wrap{border:1px solid var(--ink);background:var(--paper-lift);box-shadow:2px 3px 0 rgba(23,21,15,.08);overflow:hidden}
+#sheet{display:block;width:100%;height:auto;touch-action:none;user-select:none;-webkit-user-select:none;cursor:default}
+#sheet.is-connecting{cursor:crosshair}
+.sheet-hint{border-top:1px solid var(--rule-soft);background:rgba(23,21,15,.03);padding:8px 12px;margin:0;font-size:.82rem;font-style:italic;color:var(--ink-2);min-height:2.4em}
+.node{cursor:grab}
+.node:active{cursor:grabbing}
+.node__shape{fill:var(--paper-lift);stroke:var(--ink);stroke-width:1.5;stroke-linejoin:round}
+.node--person .node__shape{fill:var(--ink);stroke:var(--ink)}
+.node__label{font-family:var(--sans);font-size:15px;letter-spacing:.01em;fill:var(--ink);paint-order:stroke;stroke:var(--paper-lift);stroke-width:4px;stroke-linejoin:round}
+.node__halo{fill:none;stroke:var(--rust);stroke-width:1.2;stroke-dasharray:3 4}
+.node__halo--slate{stroke:var(--slate)}
+.edge__line{fill:none;stroke:var(--ink-2);stroke-width:1.25;stroke-linecap:round}
+.edge.is-selected .edge__line{stroke:var(--rust);stroke-width:1.9}
+.edge--dashed .edge__line{stroke-dasharray:7 5}
+.edge__hit{fill:none;stroke:transparent;stroke-width:18;pointer-events:stroke;cursor:pointer}
+.edge__label{font-family:var(--sans);font-size:12.5px;letter-spacing:.02em;fill:var(--ink-2);text-anchor:middle;paint-order:stroke;stroke:var(--paper-lift);stroke-width:5px;stroke-linejoin:round}
+.edge.is-selected .edge__label{fill:var(--rust)}
+.sheet-title{font-family:var(--serif);font-size:17px;font-style:italic;letter-spacing:.01em;fill:var(--ink-2)}
+.dossier{border:1px solid var(--rule);background:rgba(255,255,255,.3);padding:16px 16px 18px}
+.dossier__block+.dossier__block{margin-top:16px;padding-top:14px;border-top:1px solid var(--rule-soft)}
+.dossier h2{font-family:var(--sans);font-size:.62rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--rust);margin:0 0 10px}
+.field{display:block;margin-bottom:10px}
+.field:last-child{margin-bottom:0}
+.field>span{display:block;font-family:var(--sans);font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;color:var(--ink-3);margin-bottom:4px}
+input[type="text"],input[type="search"],select,textarea{width:100%;font-family:var(--serif);font-size:.97rem;color:var(--ink);background:rgba(255,255,255,.55);border:1px solid var(--rule);border-radius:0;padding:8px 9px;-webkit-appearance:none;appearance:none}
+select{font-family:var(--sans);font-size:.78rem;letter-spacing:.04em;background-image:linear-gradient(45deg,transparent 49%,var(--ink-2) 50%),linear-gradient(-45deg,transparent 49%,var(--ink-2) 50%);background-position:calc(100% - 16px) 55%,calc(100% - 11px) 55%;background-size:5px 5px,5px 5px;background-repeat:no-repeat;padding-right:30px}
+input:focus,select:focus,textarea:focus{outline:2px solid rgba(148,56,42,.3);outline-offset:1px;border-color:var(--rust)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.entity-list{list-style:none;margin:0;padding:0;font-size:.86rem;max-height:190px;overflow:auto}
+.entity-list li{display:flex;gap:8px;align-items:baseline;padding:5px 0;border-bottom:1px dotted var(--rule-soft);cursor:pointer}
+.entity-list li:hover{color:var(--rust)}
+.entity-list li.is-active{color:var(--rust)}
+.entity-list .glyph{font-family:var(--sans);font-size:.7rem;color:var(--ink-3);width:1.1em;flex:none}
+.entity-list .src{margin-left:auto;font-family:var(--sans);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
+.entity-list .src.is-empty{color:var(--rust)}
+.legend{list-style:none;margin:0;padding:0;font-size:.82rem;color:var(--ink-2)}
+.legend li{display:flex;gap:8px;align-items:center;padding:3px 0}
+.legend svg{flex:none}
+.reading{font-size:.88rem;line-height:1.5;color:var(--ink-2)}
+.reading p{margin:0 0 8px}
+.reading strong{color:var(--ink);font-weight:600}
+.reading .cap{display:block;font-style:italic;border-top:1px solid var(--rule-soft);padding-top:8px;margin-top:8px}
+.checklist{list-style:none;margin:0;padding:0;font-size:.86rem}
+.checklist li{display:flex;gap:8px;padding:4px 0}
+.checklist input{margin-top:4px;accent-color:var(--rust)}
+.checklist span{color:var(--ink-2)}
+.dispatch{display:grid;grid-template-columns:8.5rem minmax(0,1fr);gap:clamp(14px,3vw,34px);padding:22px 0 20px;border-top:1px solid var(--rule);text-decoration:none;color:inherit}
+.dispatch:hover{color:inherit}
+.dispatch:hover h3{color:var(--rust)}
+.dispatch__meta{font-family:var(--sans);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3);line-height:1.9}
+.dispatch__meta b{color:var(--rust);font-weight:500}
+.dispatch h3{font-size:clamp(1.15rem,2.2vw,1.5rem);font-weight:400;letter-spacing:-.012em;margin:0 0 6px}
+.dispatch p{margin:0;color:var(--ink-2);font-size:.95rem;max-width:62ch}
+.dispatch__more{display:inline-block;margin-top:10px;font-family:var(--sans);font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--rust)}
+.post-head{padding:clamp(28px,5vw,52px) 0 18px;border-bottom:1px solid var(--ink)}
+.post-head h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.02;letter-spacing:-.026em;font-weight:400;margin:0 0 14px;max-width:26ch}
+.post-meta{display:flex;flex-wrap:wrap;gap:6px 18px;font-family:var(--sans);font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+.post-body{max-width:62ch;padding:clamp(24px,4vw,40px) 0;font-size:1.06rem}
+.post-body h2{font-size:1.32rem;font-weight:600;margin:2em 0 .6em;letter-spacing:-.01em}
+.post-body h2:first-child{margin-top:0}
+.post-body blockquote{margin:1.7em 0;padding:2px 0 2px 20px;border-left:2px solid var(--rust);font-style:italic;color:var(--ink-2)}
+.post-body blockquote cite{display:block;margin-top:8px;font-family:var(--sans);font-style:normal;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3)}
+.post-body ul,.post-body ol{padding-left:1.15em;margin:0 0 1.1em}
+.post-body li{margin-bottom:.5em}
+.post-body strong{font-weight:600}
+.colophon{border-top:1px solid var(--ink);margin-top:clamp(36px,6vw,72px);padding:24px 0 64px;display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:22px;font-size:.84rem;line-height:1.55;color:var(--ink-2)}
+.colophon h2{font-family:var(--sans);font-size:.6rem;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--ink-3);margin:0 0 7px}
+.colophon p{margin:0 0 8px}
+.colophon a{color:var(--ink-2)}
+.edition{border-top:1px solid var(--rule);padding:10px 0 0;margin-top:14px;font-family:var(--sans);font-size:.6rem;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-3)}
+.diagram{width:100%;height:auto;display:block}
+.diagram text{font-family:var(--sans);font-size:11px;fill:var(--ink)}
+.diagram .arc{fill:none;stroke:var(--ink-2);stroke-width:1.2;stroke-linecap:round}
+.diagram .arc--dashed{stroke-dasharray:7 5}
+.diagram .name{paint-order:stroke;stroke:var(--paper-lift);stroke-width:4px;stroke-linejoin:round}
+.diagram .anno{fill:var(--rust);font-family:var(--serif);font-style:italic;font-size:12px}
+.diagram .mark{fill:var(--paper-lift);stroke:var(--ink);stroke-width:1.4;stroke-linejoin:round}
+.diagram .mark--person{fill:var(--ink)}
+.diagram g.node,.diagram g.edge{transition:opacity .18s ease}
+.diagram.is-focused g.node,.diagram.is-focused g.edge{opacity:.16}
+.diagram.is-focused g.node.is-lit,.diagram.is-focused g.edge.is-lit{opacity:1}
+.diagram .hit{fill:transparent;pointer-events:all}
+.diagram g.node{cursor:default}
+.diagram .key{font-family:var(--sans);font-size:10.5px;fill:var(--ink-3);letter-spacing:.04em}
+.plate-frame{border:1px solid var(--ink);background:var(--paper-lift);padding:clamp(10px,2vw,22px);box-shadow:3px 3px 0 rgba(23,21,15,.07)}
+@media (max-width:960px){.cover__grid,.two-col,.ws{grid-template-columns:minmax(0,1fr)}.cover__grid{align-items:start}.ws-bar{justify-content:flex-start}}
+@media (max-width:700px){body{font-size:16.5px}.masthead__inner{flex-direction:column;gap:10px;align-items:flex-start}.masthead__est{display:none}.step{grid-template-columns:1fr;gap:6px}.step__num{display:flex;align-items:baseline;gap:10px}.step__num small{margin-top:0}.toc a{grid-template-columns:2.4rem minmax(0,1fr)}.toc__meta{display:none}.dispatch{grid-template-columns:minmax(0,1fr);gap:8px}.callout{grid-template-columns:minmax(0,1fr)}.prose>p:first-of-type::first-letter{font-size:2.7em}.row2{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none !important}}
+@media print{.nav,.ws-bar,.dossier,.btn,body::before{display:none !important}.page[hidden]{display:block !important}}
+</style>
+</head>
+<body>
+
+
+<header class="masthead">
+  <div class="shell">
+    <div class="masthead__inner">
+      <a class="masthead__mark" href="#cover"><b>The Lombardi Method</b> <span>Journal</span></a>
+      <div class="masthead__est">An education in seeing connections</div>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="#cover">Cover</a>
+      <a href="#method">The Method</a>
+      <a href="#case-study">Case Study</a>
+      <a href="#workshop">Workshop</a>
+      <a href="#dispatches">Dispatches</a>
+    </nav>
+    <p class="edition">Single-file edition · one document, all sections · works offline</p>
+  </div>
+</header>
+
+<main>
+
+<!-- ===================== COVER ===================== -->
+<section class="page" id="cover">
+  <div class="shell cover">
+    <div class="cover__grid">
+      <div>
+        <div class="cover__kicker"><span class="label label--rust">Volume I · Issue 04 · A Working Journal</span></div>
+        <h1 class="display">The Lombardi Method: an education in <em>seeing connections</em></h1>
+        <p class="dek">How to turn ordinary research into a drawing — five steps, one close reading of a single artwork, and a worktable for your own subject.</p>
+        <div class="cover__meta">
+          <span>Five steps</span>
+          <span>One plate</span>
+          <span>One workshop</span>
+          <span>Reading time 12 min</span>
+        </div>
+      </div>
+
+      <figure class="figure">
+        <svg class="plate-svg" viewBox="0 0 460 340" role="img" aria-labelledby="figCoverTitle figCoverDesc">
+          <title id="figCoverTitle">A schematic narrative structure</title>
+          <desc id="figCoverDesc">A diagram of circles, squares and diamonds joined by curved lines, with two small red annotations.</desc>
+          <defs>
+            <filter id="pencilCover" x="-12%" y="-12%" width="124%" height="124%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="6" result="n"/>
+              <feDisplacementMap in="SourceGraphic" in2="n" scale="1.9" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+            <marker id="arrCover" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M0,1 L9,5 L0,9" fill="none" stroke="#3d392e" stroke-width="1.3"/>
+            </marker>
+          </defs>
+
+          <g filter="url(#pencilCover)" fill="none" stroke="#3d392e" stroke-width="1.15" stroke-linecap="round" marker-end="url(#arrCover)">
+            <path d="M58,48 Q100,70 155,112"/>
+            <path d="M155,112 Q190,152 205,200"/>
+            <path d="M205,200 Q252,112 310,58"/>
+            <path d="M310,58 Q168,120 86,262"/>
+            <path d="M310,58 Q342,182 322,268"/>
+            <path d="M205,200 Q240,268 250,306"/>
+            <path d="M400,150 Q382,220 322,268" stroke-dasharray="6 5"/>
+            <path d="M400,150 Q372,92 310,58" stroke-dasharray="6 5"/>
+          </g>
+
+          <g stroke="#17150f" stroke-width="1.5" fill="#fbf7ee">
+            <rect x="206" y="201" width="15" height="15" fill="none"/>
+            <rect x="147" y="104" width="15" height="15" fill="none"/>
+            <rect x="79" y="254" width="15" height="15" fill="none"/>
+            <rect x="315" y="260" width="15" height="15" fill="none"/>
+            <rect x="393" y="142" width="15" height="15" fill="none"/>
+            <rect x="243" y="298" width="15" height="15" fill="none"/>
+            <path d="M310,50 L319,58 L310,66 L301,58 Z" fill="none"/>
+          </g>
+          <circle cx="58" cy="48" r="5.5" fill="#17150f"/>
+
+          <g>
+            <text x="48" y="34" text-anchor="middle">M. McLean</text>
+            <text x="155" y="94" text-anchor="middle">Trucking Co.</text>
+            <text x="310" y="42" text-anchor="middle">Ideal X, 1956</text>
+            <text x="205" y="238" text-anchor="middle">Steamship Co.</text>
+            <text x="86" y="292" text-anchor="middle">Port Newark</text>
+            <text x="322" y="298" text-anchor="middle">Houston</text>
+            <text x="401" y="132" text-anchor="middle">Matson</text>
+            <text x="250" y="332" text-anchor="middle">Sea-Land</text>
+          </g>
+
+          <g fill="#94382a" font-size="10" font-family="Archivo, sans-serif" letter-spacing="0.5">
+            <text x="238" y="152" transform="rotate(-24 238 152)">purchased, 1955</text>
+            <text x="330" y="164">competitor</text>
+          </g>
+        </svg>
+        <figcaption class="figcap"><b>Fig. 1</b> A narrative structure, drawn the way Lombardi drew them: names as marks, relationships as arcs, direction as an arrowhead. Subject and links must come from documents, never from a hunch.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="shell section">
+    <div class="section-head">
+      <h2>The premise</h2>
+      <span class="num">Statement</span>
+    </div>
+    <div class="two-col">
+      <div class="prose">
+        <p>Mark Lombardi spent the last six years of his life doing something that looked, from the outside, like clerical work. He read newspapers, court filings and corporate records. He kept index cards — around fourteen and a half thousand of them by the end — and then, on large sheets of paper, he drew curved lines between the names he had found.</p>
+        <p>The drawings were not illustrations of his research. They <em>were</em> the research, set down where it could be read: a circle for an individual, a square for a company or a bank or a ministry, an arrow for the direction in which money, ownership or obligation moved. He called the series <em>Narrative Structures</em>, and that is exactly what they are — stories told with a pencil, in which the evidence is the line itself.</p>
+        <blockquote>
+          I began taking notes, then sketching out a simple tree chart… Within days, I began making more of these charts, depicting other corporate networks I had researched.
+          <cite>Mark Lombardi, on how the drawings began</cite>
+        </blockquote>
+        <p>This journal exists to teach the method rather than to admire the results. It will not tell you that the world is run by a hidden hand; it will tell you that ordinary things — a water contract, a shipping container, a bankrupt bank, a fire in a grain silo — are held together by relationships that can be traced in public records. Learning to draw those relationships is learning to see them.</p>
+        <p>The lesson is not the scandal. The lesson is that <strong>research itself can be art</strong>, if you are patient enough to keep the receipts.</p>
+      </div>
+      <div>
+        <div class="margin-note">
+          <p><span class="label">Who he was</span>Mark Lombardi (1951–2000), born outside Syracuse, New York, studied art history at Syracuse University and worked as a curator, reference librarian and archivist in Houston before turning to drawing full time. He made the first of the <em>Narrative Structures</em> in the early 1990s and died in Brooklyn in March 2000.</p>
+          <p>Twenty of his drawings are in the collection of the Museum of Modern Art; ten are at the Whitney Museum of American Art.</p>
+        </div>
+        <div class="margin-note" style="margin-top:26px;">
+          <p><span class="label">What this is not</span>A site about conspiracy. A line in these drawings does not mean a crime was committed. It means two names appear in the same document, in a relationship the artist could cite. Everything else is interpretation — and interpretation has to be argued for, in the open, in words.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="shell section">
+    <div class="section-head">
+      <h2>The five steps</h2>
+      <span class="num">Contents</span>
+    </div>
+    <ol class="toc">
+      <li><a href="#observe">
+        <span class="toc__num">01</span>
+        <span class="toc__title">Observe<small>Choose something ordinary. Ask what holds it up.</small></span>
+        <span class="toc__meta">See Step I</span>
+      </a></li>
+      <li><a href="#investigate">
+        <span class="toc__num">02</span>
+        <span class="toc__title">Investigate<small>Build an archive of documents, not of opinions.</small></span>
+        <span class="toc__meta">See Step II</span>
+      </a></li>
+      <li><a href="#connect">
+        <span class="toc__num">03</span>
+        <span class="toc__title">Connect<small>Name the relationships you can source. Set the source beside each one.</small></span>
+        <span class="toc__meta">See Step III</span>
+      </a></li>
+      <li><a href="#compose">
+        <span class="toc__num">04</span>
+        <span class="toc__title">Compose<small>Turn the network into a page that can be read in one sitting.</small></span>
+        <span class="toc__meta">See Step IV</span>
+      </a></li>
+      <li><a href="#narrate">
+        <span class="toc__num">05</span>
+        <span class="toc__title">Narrate<small>Say what the shape means — and what it does not.</small></span>
+        <span class="toc__meta">See Step V</span>
+      </a></li>
+    </ol>
+  </div>
+
+  <div class="shell section">
+    <div class="section-head">
+      <h2>Plate I — the case study</h2>
+      <span class="num">Exegesis</span>
+    </div>
+    <div class="two-col">
+      <div>
+        <p class="label label--rust">George W. Bush, Harken Energy, and Jackson Stephens, ca. 1979–90</p>
+        <p style="font-size:1.14rem;line-height:1.55;max-width:46ch;">One drawing, followed line by line: what Lombardi read, which relationships he was willing to draw, how he separated a court record from a newspaper report, and where he stopped.</p>
+        <p><a class="btn btn--rust" href="#case-study">Read the plate</a></p>
+      </div>
+      <figure class="figure">
+        <svg class="plate-svg" viewBox="0 0 420 220" role="img" aria-labelledby="figPlateTitle">
+          <title id="figPlateTitle">Detail: a chain of three linked names</title>
+          <g filter="url(#pencilCover)" fill="none" stroke="#3d392e" stroke-width="1.15" stroke-linecap="round">
+            <path d="M60,110 Q110,60 168,96"/>
+            <path d="M168,96 Q220,140 300,110" stroke-dasharray="6 5"/>
+            <path d="M60,110 Q180,190 300,110"/>
+          </g>
+          <g stroke="#17150f" stroke-width="1.4" fill="#fbf7ee">
+            <rect x="160" y="88" width="15" height="15" fill="none"/>
+          </g>
+          <circle cx="60" cy="110" r="5.5" fill="#17150f"/>
+          <circle cx="300" cy="110" r="5.5" fill="#17150f"/>
+          <g fill="#17150f" font-size="11" font-family="Archivo, sans-serif">
+            <text x="60" y="90" text-anchor="middle">J. R. Bath</text>
+            <text x="168" y="76" text-anchor="middle">Arbusto Energy</text>
+            <text x="300" y="90" text-anchor="middle">G. W. Bush</text>
+          </g>
+          <g fill="#94382a" font-size="10" font-family="Archivo, sans-serif">
+            <text x="212" y="72">investment, 1979</text>
+          </g>
+        </svg>
+        <figcaption class="figcap"><b>Detail</b> Three nodes and two lines are enough to hold a paragraph of history. The rest of the page is the argument for why each line is there.</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="shell section">
+    <div class="section-head">
+      <h2>The workshop</h2>
+      <span class="num">Practical</span>
+    </div>
+    <div class="two-col">
+      <div>
+        <p style="font-size:1.1rem;line-height:1.55;max-width:48ch;">Choose a subject, name its actors, and draw only the connections you can point to in a document. The sheet keeps your evidence beside every line and writes the caption for you.</p>
+        <p><a class="btn" href="#workshop">Open the worktable</a></p>
+      </div>
+      <ul class="checklist" style="font-size:.95rem;">
+        <li><span>Subject prompts for an object, a place, a company, an event, a person.</span></li>
+        <li><span>Four kinds of mark: individual, organisation, event, document.</span></li>
+        <li><span>Solid lines for what a record states; dashed for what a report alleges.</span></li>
+        <li><span>An auto-generated reading of the network, and a caption you can copy.</span></li>
+        <li><span>Export your drawing as an <code>.svg</code> file. Nothing is uploaded anywhere.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="shell section">
+    <div class="section-head">
+      <h2>Dispatches</h2>
+      <span class="num">From the notebook</span>
+    </div>
+    <a class="dispatch" href="#post-index-cards">
+      <div class="dispatch__meta"><b>Method</b><br>12 January<br>6 min</div>
+      <div>
+        <h3>Fourteen Thousand Index Cards</h3>
+        <p>Lombardi's archive was not a mood board. It was a filing system with rules — and the rules are the part you can copy.</p>
+        <span class="dispatch__more">Read the dispatch</span>
+      </div>
+    </a>
+    <a class="dispatch" href="#post-accusation">
+      <div class="dispatch__meta"><b>Ethics</b><br>21 February<br>7 min</div>
+      <div>
+        <h3>The Difference Between a Diagram and an Accusation</h3>
+        <p>A line can describe a relationship without describing a crime. On captions, qualifiers, and the discipline of stopping where the document stops.</p>
+        <span class="dispatch__more">Read the dispatch</span>
+      </div>
+    </a>
+    <p style="margin-top:22px;"><a class="btn btn--ghost" href="#dispatches">All dispatches</a></p>
+  </div>
+
+  <div class="shell">
+    <div class="callout">
+      <p>The method is not about finding villains. It is about <em>learning to see the structure</em> that ordinary business leaves behind.</p>
+      <a class="btn" href="#method">Begin with observation</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== THE METHOD ===================== -->
+<section class="page" id="method" hidden>
+  <div class="shell cover" style="padding-bottom:10px;">
+    <div class="cover__kicker"><span class="label label--rust">The Method · Five Steps</span></div>
+    <h1 class="display" style="max-width:18ch;">Research is the <em>drawing</em></h1>
+    <p class="dek" style="max-width:46ch;">Lombardi did not illustrate conclusions he had already reached. He filed facts until the shape of a situation became visible, then transcribed the shape. These five steps are that practice, written down.</p>
+    <div class="cover__meta">
+      <span>Step I — V</span>
+      <span>Exercises included</span>
+      <span>No subject too ordinary</span>
+    </div>
+  </div>
+
+  <div class="shell" style="padding-top:28px;">
+    <div class="two-col">
+      <div class="prose">
+        <p>He came to drawing late, and sideways. Before the diagrams, Lombardi was a reference librarian at the Houston Public Library, ran a small gallery, and wrote a book on the drug wars. When a newspaper series on the savings-and-loan collapse sent him looking for the people involved, he found he was keeping thousands of cards and could no longer hold the network in his head.</p>
+        <p>So he laid the cards out, traced the relationships between them, and drew the result. The charts began as a filing device for his own use. They became the work. What follows is not an imitation of his hand — nobody draws those arcs by imitating them — but a description of the discipline underneath: what to look at, what to keep, what to draw, what to leave out, and what to say when the drawing is finished.</p>
+      </div>
+      <div>
+        <div class="margin-note">
+          <p><span class="label">A note on ambition</span>You are not expected to produce a masterpiece. You are expected to produce a page on which every line can be defended. That page is already the beginning of an artwork.</p>
+          <p>The whole method fits on one sentence: <em>find a subject with paperwork, read the paperwork, draw what the paperwork says.</em></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="shell" id="observe">
+    <article class="step">
+      <div class="step__num">01<small>Observe</small></div>
+      <div class="step__body">
+        <h2>Look until the ordinary thing becomes strange</h2>
+        <p class="step__sub">Choose something close enough to touch, and ask what holds it up.</p>
+        <p>Lombardi's subject happened to be a banking scandal, but the method does not require a scandal. It requires an object with a paper trail. A container port. A hospital's catering contract. A fire station. The building your studio is in, and whoever owns it. Every one of these is the visible tip of a structure of loans, leaseholds, licences, inspections and obligations.</p>
+        <p>Observation here is not staring. It is the moment you notice that the thing in front of you is a <em>result</em> — of decisions taken elsewhere, by people whose names appear somewhere. Write those names down as questions: who signed for it, who owns it, who regulates it, who profits from it, who lost when it was built?</p>
+        <div class="box box--do">
+          <p class="label label--rust">Field exercise · twenty minutes</p>
+          <p>Take a sheet of paper and divide it into three columns: <strong>What I can see</strong>, <strong>What I cannot know by looking</strong>, <strong>Where a record might live</strong>. Go outside. Fill the first column with twelve facts, not impressions ("four galvanised bolts at the base", not "industrial"). Fill the second column from the first. Fill the third from the second — a deeds office, a procurement portal, a council planning file, a newspaper archive, a company registry.</p>
+        </div>
+        <div class="box box--watch">
+          <p class="label">Watch for</p>
+          <p>Choosing a subject whose answer you already want. If the research can only confirm what you suspected, you are not observing; you are looking for illustrations. Change the subject, or change the question.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="step" id="investigate">
+      <div class="step__num">02<small>Investigate</small></div>
+      <div class="step__body">
+        <h2>Build an archive of documents, not of opinions</h2>
+        <p class="step__sub">One card, one fact, one citation. Nothing else goes on the card.</p>
+        <p>Lombardi accumulated roughly fourteen and a half thousand index cards. The number is legendary, but the useful part is the format. A card is small enough to hold a single assertion, and it forces you to write down where the assertion came from. When the network grew too dense to remember, the cards could be laid out and the drawing could begin.</p>
+        <p>Rank your sources, and be honest about the ranking. A court judgment, a regulatory filing, a corporate registry entry, a patent, a lease, a transcript: these state things. A newspaper reports what someone said. A book summarises; a later article summarises the book. Repetition is not corroboration — a claim reprinted in eight outlets is still one origin, and drawing it twice does not make it truer.</p>
+        <div class="box box--do">
+          <p class="label label--rust">Field exercise · one hour</p>
+          <p>Make ten cards. Each carries: the fact (one sentence), the name of the person or body it connects to another name, the source, the date, and a page or paragraph number. Then sort them into two piles — <strong>found</strong> and <strong>borrowed</strong>, where "borrowed" means you have the story but not the document behind it. The borrowed pile is your reading list, not your drawing.</p>
+        </div>
+        <div class="box box--watch">
+          <p class="label">Watch for</p>
+          <p>Circular reporting. Trace any striking fact back to its earliest appearance before you draw a line to it. If the trail ends in "sources say", it does not belong in the drawing yet.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="step" id="connect">
+      <div class="step__num">03<small>Connect</small></div>
+      <div class="step__body">
+        <h2>A line is a citation you can point at</h2>
+        <p class="step__sub">Name the verb before you draw the arc.</p>
+        <p>Two names in the same paragraph are not a connection. A connection needs a verb: <em>owned</em>, <em>employed</em>, <em>lent to</em>, <em>contracted with</em>, <em>sued</em>, <em>directed</em>, <em>represented</em>, <em>succeeded</em>. If you cannot supply the verb and the source, you have a suspicion wearing a diagram's clothes.</p>
+        <p>Direction matters. Money moves one way; obligations the other; ownership sits above. Lombardi used arrowheads to keep those apart, and he used interruptions in a line when he could only establish part of a chain. In his drawings, red was reserved for what was verifiable in the strongest sense — court judgments, dollar amounts awarded or recorded — which is why the red in those sheets is so sparse and so loud.</p>
+        <div class="box box--do">
+          <p class="label label--rust">Field exercise · forty minutes</p>
+          <p>Take your ten cards and pair them. For each pair, write the verb in the middle of a new card, then write <strong>documented</strong>, <strong>reported</strong>, <strong>alleged</strong> or <strong>inferred</strong> beside it. Only the first two go into a solid line. "Alleged" is dashed and labelled as such. "Inferred" stays in your notebook — explanation, not evidence.</p>
+        </div>
+        <div class="box box--watch">
+          <p class="label">Watch for</p>
+          <p>Proximity dressed as causation: same city, same school, same charity gala. A shared address is a fact; it is rarely a relationship. Draw the fact and let the drawing be dull in that place.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="step" id="compose">
+      <div class="step__num">04<small>Compose</small></div>
+      <div class="step__body">
+        <h2>Layout is an argument</h2>
+        <p class="step__sub">Where you put a name is a claim about its importance.</p>
+        <p>A diagram is not a chart that happens to you. Someone decided that the bank sits at the centre, that the years run left to right, that this cluster is allowed to be dense and that one is given air. Lombardi's sheets are composed — arcs bow out to avoid a crossing, labels sit outside the mesh, the page breathes where the evidence is thin. That careful emptiness is not decoration; it is honesty about how much he knew.</p>
+        <p>Work with a limit. Twelve nodes is a page. Fifty is a texture, and textures cannot be read. If a subject needs more, make a second plate — let each drawing carry one argument.</p>
+
+        <figure class="figure" style="margin:24px 0 6px;max-width:460px;">
+          <svg class="plate-svg" viewBox="0 0 420 120" role="img" aria-labelledby="notationTitle">
+            <title id="notationTitle">The marks of a narrative structure</title>
+            <defs>
+              <marker id="arrN" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M1,1 L9,5 L1,9" fill="none" stroke="#3d392e" stroke-width="1.3"/>
+              </marker>
+            </defs>
+            <g fill="none" stroke="#3d392e" stroke-width="1.3">
+              <path d="M90,40 Q120,30 150,44" marker-end="url(#arrN)"/>
+              <path d="M90,78 Q120,96 150,82" stroke-dasharray="6 5" marker-end="url(#arrN)"/>
+            </g>
+            <circle cx="70" cy="34" r="5.5" fill="#17150f"/>
+            <rect x="142" y="36" width="15" height="15" fill="#fbf7ee" stroke="#17150f" stroke-width="1.4"/>
+            <path d="M222,34 L231,42 L222,50 L213,42 Z" fill="none" stroke="#17150f" stroke-width="1.4"/>
+            <circle cx="70" cy="86" r="5.5" fill="#17150f"/>
+            <rect x="142" y="74" width="15" height="15" fill="#fbf7ee" stroke="#17150f" stroke-width="1.4"/>
+            <g fill="#17150f" font-family="Archivo, sans-serif" font-size="10.5">
+              <text x="166" y="34">organisation</text>
+              <text x="240" y="46">event</text>
+              <text x="166" y="76">solid = a record states it</text>
+              <text x="166" y="94">dashed = a report alleges it</text>
+              <text x="14" y="14" fill="#94382a">person</text>
+            </g>
+          </svg>
+          <figcaption class="figcap"><b>Fig. 2</b> Keep the vocabulary small. Four kinds of mark and two kinds of line are enough for almost any subject; a legend teaches the reader how to look.</figcaption>
+        </figure>
+
+        <div class="box box--do">
+          <p class="label label--rust">Field exercise · one page</p>
+          <p>Draw twelve nodes on paper before you draw them on a screen. No node may sit on top of another; no line may pass through a third name; every edge needs its verb written along the curve. Then title the sheet with the subject and a date range — <em>"…, ca. 1979–90"</em> — because a network without a period is a claim about eternity.</p>
+        </div>
+        <div class="box box--watch">
+          <p class="label">Watch for</p>
+          <p>Beauty that outruns the evidence. A gorgeous knot in the centre of the page will be read as proof of something. Keep the ornament in the line quality, not in the density.</p>
+        </div>
+      </div>
+    </article>
+
+    <article class="step" id="narrate">
+      <div class="step__num">05<small>Narrate</small></div>
+      <div class="step__body">
+        <h2>Say what the shape means, and where it stops</h2>
+        <p class="step__sub">The caption is half the artwork.</p>
+        <p>The drawing shows a structure. The caption says what you think the structure does: how capital moved, where risk was parked, which institution appears at every junction, what changed after a particular year. That is the story, and it must be written in ordinary sentences that could be argued with.</p>
+        <p>Then the second paragraph, the one most people leave out: what the drawing cannot show. Gaps in the record. Periods you could not document. Names you chose not to include, and why. Readers trust a diagram that admits its edges far more than one that pretends to be complete.</p>
+        <div class="box box--do">
+          <p class="label label--rust">Field exercise · one hundred and fifty words</p>
+          <p>Write three paragraphs beneath your sheet: <strong>The structure</strong> (what the shape shows, in plain language), <strong>The gap</strong> (what is missing and where you looked), <strong>The claim you are not making</strong> (the accusation the drawing could be misread as, stated and refused). Cut every adjective that is doing persuasion rather than description.</p>
+        </div>
+        <div class="box box--watch">
+          <p class="label">Watch for</p>
+          <p>The single-cause story. Real networks are redundant: there is rarely one puppet-master and usually a dozen intermediaries, each acting in their own interest. If your diagram needs a villain at the centre to work, it is probably wrong.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="shell">
+    <div class="callout">
+      <p>The one rule that holds the other five together: <em>if you cannot source it, you cannot draw it.</em></p>
+      <a class="btn btn--rust" href="#workshop">Try it on the worktable</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== CASE STUDY ===================== -->
+<section class="page" id="case-study" hidden>
+  <div class="shell post-head">
+    <p class="label label--rust">Plate I · A single artwork, read closely</p>
+    <h1>George W. Bush, Harken Energy, and Jackson Stephens, ca. 1979–90</h1>
+    <div class="post-meta">
+      <span>Mark Lombardi, graphite on paper</span>
+      <span>From the series <em>Narrative Structures</em></span>
+      <span>Reading time 14 min</span>
+    </div>
+  </div>
+
+  <div class="shell section" style="padding-top:26px;">
+    <div class="two-col">
+      <div class="prose">
+        <p>By the time he made this sheet, Lombardi had already trained himself into a particular kind of attention. He read the business pages the way other people read novels — for plot, for recurring characters, for the moment when a name that appeared in one story turns up, years later, in another. Then he drew what he had found: names as marks, relationships as arcs, and beside the whole thing the dates that prove the drawing is about a period and not a permanent state of affairs.</p>
+        <p>The subject is a run of Texas and Arkansas business dealings that had been reported on for years, and which resurfaced in the American press through the 1990s: an oil company that George W. Bush had been involved in, a board seat at another, an offshore drilling concession, financing arranged through Little Rock, and, at the edge of the sheet, a Houston businessman, James R. Bath, who had once put money into Bush's first oil company and who, for a period, represented the interests of the bin Laden family in the United States.</p>
+        <p>What makes the drawing worth studying is not the allegation it might seem to support. It is the discipline with which Lombardi keeps the difference between a documented relationship and a suggestive one visible on the page.</p>
+      </div>
+      <div>
+        <div class="margin-note">
+          <p><span class="label">The sheet</span><strong>George W. Bush, Harken Energy, and Jackson Stephens, ca. 1979–90.</strong> Graphite on paper. One of the <em>Narrative Structures</em>, begun in the early 1990s.</p>
+          <p>Reproduced — in detail — on the cover of <em>Mark Lombardi: Global Networks</em> (Independent Curators International, 2003), the catalogue for the exhibition curated by Robert Hobbs that travelled to nine museums between 2003 and 2005.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="shell section" style="padding-top:0;">
+    <div class="section-head">
+      <h2>The structure, schematically</h2>
+      <span class="num">Fig. 3</span>
+    </div>
+    <figure class="figure" style="margin:0;">
+      <div class="plate-frame">
+        <svg id="plateDiagram" class="diagram" viewBox="0 0 640 420" role="img" aria-labelledby="plateTitle plateDesc">
+          <title id="plateTitle">Schematic reconstruction of a Lombardi narrative structure</title>
+          <desc id="plateDesc">Eight nodes for people, companies and an event, joined by seven curved lines; three are dashed to show reported rather than recorded relationships. Point at a name to isolate its links.</desc>
+          <defs>
+            <filter id="pencilPlate" x="-10%" y="-10%" width="120%" height="120%">
+              <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="12" result="n"/>
+              <feDisplacementMap in="SourceGraphic" in2="n" scale="1.5" xChannelSelector="R" yChannelSelector="G"/>
+            </filter>
+            <marker id="pEnd" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+              <path d="M1,1 L9,5 L1,9" fill="none" stroke="#3d392e" stroke-width="1.3"/>
+            </marker>
+            <marker id="pBoth" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M1,1 L9,5 L1,9" fill="none" stroke="#3d392e" stroke-width="1.3"/>
+            </marker>
+          </defs>
+
+          <text x="20" y="26" class="name" style="font-family:Spectral,serif;font-style:italic;font-size:14px;">Narrative structure: a schematic reading, ca. 1979–90</text>
+          <line x1="20" y1="36" x2="620" y2="36" stroke="#17150f" stroke-width="0.8"/>
+
+          <g filter="url(#pencilPlate)">
+            <g class="edge" data-a="family" data-b="bath">
+              <path class="arc arc--dashed" d="M70,290 Q60,200 120,130" marker-end="url(#pEnd)"/>
+              <text class="name" x="92" y="208">represented</text>
+            </g>
+            <g class="edge" data-a="bath" data-b="arbusto">
+              <path class="arc arc--dashed" d="M120,130 Q175,80 250,60" marker-end="url(#pEnd)"/>
+              <text class="name" x="180" y="76">investment, 1979</text>
+              <text class="anno" x="150" y="104">$50,000, reported</text>
+            </g>
+            <g class="edge" data-a="bush" data-b="arbusto">
+              <path class="arc" d="M300,200 Q300,120 250,60" marker-end="url(#pEnd)"/>
+              <text class="name" x="316" y="132">founder</text>
+            </g>
+            <g class="edge" data-a="bush" data-b="harken">
+              <path class="arc" d="M300,200 Q380,150 450,120" marker-start="url(#pBoth)" marker-end="url(#pBoth)"/>
+              <text class="name" x="378" y="176">board seat · stock loan</text>
+            </g>
+            <g class="edge" data-a="stephens" data-b="harken">
+              <path class="arc arc--dashed" d="M500,330 Q520,230 450,120" marker-end="url(#pEnd)"/>
+              <text class="name" x="500" y="262">financing</text>
+            </g>
+            <g class="edge" data-a="stephens" data-b="bcci">
+              <path class="arc arc--dashed" d="M500,330 Q430,360 330,350" marker-end="url(#pEnd)"/>
+              <text class="name" x="423" y="374">reported dealings</text>
+            </g>
+            <g class="edge" data-a="harken" data-b="bahrain">
+              <path class="arc" d="M450,120 Q540,140 560,220" marker-end="url(#pEnd)"/>
+              <text class="name" x="528" y="142">offshore concession, 1989</text>
+            </g>
+          </g>
+
+          <g class="node" data-node="family">
+            <rect class="hit" x="45" y="265" width="50" height="50"/>
+            <rect class="mark" x="62" y="282" width="16" height="16"/>
+            <text class="name" x="95" y="316" text-anchor="middle">bin Laden family interests</text>
+          </g>
+          <g class="node" data-node="bath">
+            <circle class="hit" cx="120" cy="130" r="24"/>
+            <circle class="mark mark--person" cx="120" cy="130" r="5.5"/>
+            <text class="name" x="134" y="134">J. R. Bath</text>
+          </g>
+          <g class="node" data-node="arbusto">
+            <rect class="hit" x="225" y="35" width="50" height="50"/>
+            <rect class="mark" x="242" y="52" width="16" height="16"/>
+            <text class="name" x="250" y="42" text-anchor="middle">Arbusto Energy</text>
+          </g>
+          <g class="node" data-node="bush">
+            <circle class="hit" cx="300" cy="200" r="24"/>
+            <circle class="mark mark--person" cx="300" cy="200" r="5.5"/>
+            <text class="name" x="314" y="204">G. W. Bush</text>
+          </g>
+          <g class="node" data-node="harken">
+            <rect class="hit" x="425" y="95" width="50" height="50"/>
+            <rect class="mark" x="442" y="112" width="16" height="16"/>
+            <text class="name" x="450" y="102" text-anchor="middle">Harken Energy</text>
+          </g>
+          <g class="node" data-node="bahrain">
+            <path class="hit" d="M535,195 L560,220 L535,245 L510,220 Z"/>
+            <path class="mark" d="M552,212 L560,220 L552,228 L544,220 Z"/>
+            <text class="name" x="548" y="258" text-anchor="end">Bahrain concession</text>
+          </g>
+          <g class="node" data-node="stephens">
+            <rect class="hit" x="475" y="305" width="50" height="50"/>
+            <rect class="mark" x="492" y="322" width="16" height="16"/>
+            <text class="name" x="500" y="352" text-anchor="middle">Stephens Inc.</text>
+          </g>
+          <g class="node" data-node="bcci">
+            <rect class="hit" x="305" y="325" width="50" height="50"/>
+            <rect class="mark" x="322" y="342" width="16" height="16"/>
+            <text class="name" x="330" y="372" text-anchor="middle">BCCI</text>
+          </g>
+
+          <g transform="translate(20,380)">
+            <circle cx="6" cy="6" r="4.5" fill="#17150f"/>
+            <text class="key" x="16" y="10">individual</text>
+            <rect x="84" y="0" width="12" height="12" fill="#fbf7ee" stroke="#17150f" stroke-width="1.3"/>
+            <text class="key" x="102" y="10">organisation</text>
+            <path d="M196,0 L202,6 L196,12 L190,6 Z" fill="none" stroke="#17150f" stroke-width="1.3"/>
+            <text class="key" x="208" y="10">event</text>
+            <line x1="266" y1="6" x2="300" y2="6" stroke="#3d392e" stroke-width="1.2"/>
+            <text class="key" x="306" y="10">recorded</text>
+            <line x1="372" y1="6" x2="406" y2="6" stroke="#3d392e" stroke-width="1.2" stroke-dasharray="6 4"/>
+            <text class="key" x="412" y="10">reported</text>
+            <text class="key" x="480" y="10">point at a name</text>
+          </g>
+        </svg>
+      </div>
+      <figcaption class="figcap" style="max-width:78ch;"><b>Fig. 3</b> A schematic reconstruction, drawn for this journal — not a reproduction of Lombardi's sheet. Nodes and links follow relationships reported in the published accounts listed below; a line records that a relationship was reported, not that it was wrongful.</figcaption>
+    </figure>
+  </div>
+
+  <div class="shell section">
+    <div class="section-head">
+      <h2>Four decisions on the sheet</h2>
+      <span class="num">How it was drawn</span>
+    </div>
+    <article class="step">
+      <div class="step__num">01<small>Selection</small></div>
+      <div class="step__body">
+        <h2>What enters the drawing at all</h2>
+        <p>Lombardi drew companies, banks, individuals, agencies, and occasionally a single transaction large enough to hold a thread together. He did not draw the whole of any life. A reader looking for the full biography of any name on the sheet will not find it, and is not meant to: the node exists to carry relationships, and a name that carries nothing is left out.</p>
+        <p>The selection is where the argument begins. Include the bank and the diagram says the bank mattered. Omit the regulator and the diagram says regulation did not. Both may be defensible — but they are claims, and they should be answerable in the caption.</p>
+      </div>
+    </article>
+    <article class="step">
+      <div class="step__num">02<small>Direction</small></div>
+      <div class="step__body">
+        <h2>Which way the arrow points</h2>
+        <p>An arrowhead is a sentence: <em>lent to</em>, <em>acquired</em>, <em>appointed</em>, <em>paid</em>. Where the record describes an exchange in both directions — a loan that is also a shareholding — Lombardi used two heads, or bent the line so the reciprocity was visible. He was careful with direction in a way that readers often miss: reversing an arrow turns a creditor into a debtor.</p>
+      </div>
+    </article>
+    <article class="step">
+      <div class="step__num">03<small>Qualification</small></div>
+      <div class="step__body">
+        <h2>The difference a dashed line makes</h2>
+        <p>Not every relationship is equally strong in the record. One is a court judgment; another is a sentence in a newspaper quoting an unnamed source. Lombardi registered that difference in the drawing itself — the density of the line, the interruption in it, and the small red notations he reserved for the hardest facts. Robert Hobbs has described those red marks as court judgments and dollar amounts: <em>"That is verifiable information."</em></p>
+        <p>The lesson is portable even if you never use red: decide what your two or three levels of certainty are, invent a mark for each, and put the key on the sheet where a reader can find it.</p>
+      </div>
+    </article>
+    <article class="step">
+      <div class="step__num">04<small>Omission</small></div>
+      <div class="step__body">
+        <h2>What is left off, and left visibly off</h2>
+        <p>Lombardi's sheets have empty regions. A cluster of dense incident sits at one side and a long arc crosses an almost blank field to reach a name that would otherwise float free. Those spaces are not failures of composition; they are where the record was thin, and he let them stay thin.</p>
+        <p>The most important omission in a drawing like this one is interpretive: the connection between two names may be documented, and the meaning of that connection may not be. A sheet can show that money and a board seat met in the same company without drawing the conclusion that a favour was traded. That conclusion belongs in the caption — written, argued, and exposed to disagreement.</p>
+      </div>
+    </article>
+  </div>
+
+  <div class="shell section">
+    <div class="two-col">
+      <div>
+        <div class="box box--watch" style="margin-top:0;">
+          <p class="label">What the drawing does not claim</p>
+          <p>A line on a Lombardi sheet is a citation, not a verdict. It records that a relationship between two names appears in a document he read. It does not record that the relationship was improper, that a law was broken, or that one party intended anything at all.</p>
+          <p>Where this journal's schematic is dashed, the underlying relationship was <em>reported</em> — in a newspaper, a book, or a filing — rather than established in a court. Dashed lines are the drawing's way of saying "this is what the record says so far".</p>
+        </div>
+      </div>
+      <div class="prose">
+        <h3>The inquiry of October 2001</h3>
+        <p>Five weeks after the attacks of 11 September 2001, an FBI agent contacted the Whitney Museum of American Art, where ten of Lombardi's drawings were held, asking for a reproduction of <em>BCCI-ICIC &amp; FAB, 1972–1991 (4th Version)</em> — or, failing that, to see the work itself. The agent was tracing the financial networks around Osama bin Laden, and had found that an artist had already drawn a version of them.</p>
+        <p>The episode is usually told as an irony: the artist who died in March 2000, unread by the institutions he mapped, became a source for an investigation. It is more useful as a lesson about the method. What the agent wanted was not Lombardi's opinion. It was the citations — the indexed, dated, sourced relationships the drawing had made visible. A drawing built that way can be read by someone who does not share the artist's politics, which is precisely what makes it evidence rather than rhetoric.</p>
+        <p>It also sets the limit. Federal investigators did not treat the sheet as proof of anything; they treated it as a map of where to look. That is what a diagram is for.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="shell">
+    <div class="callout">
+      <p>Read the sheet as a research tool, then build one: <em>eight names, seven lines, every line sourced.</em></p>
+      <a class="btn btn--rust" href="#workshop">Open the worktable</a>
+    </div>
+  </div>
+
+  <div class="shell section" id="sources">
+    <div class="section-head">
+      <h2>Sources &amp; further reading</h2>
+      <span class="num">Notes</span>
+    </div>
+    <div class="two-col">
+      <div class="prose" style="font-size:.95rem;">
+        <ol>
+          <li>Robert Hobbs and Judith Richards, <em>Mark Lombardi: Global Networks</em> (New York: Independent Curators International, 2003). The catalogue of the travelling exhibition curated by Hobbs; source for the account of the red notations, the FBI inquiry, and Lombardi's own description of how the charts began.</li>
+          <li>Roberta Smith, "Mark Lombardi, 48, an Artist Who Was Inspired by Scandals", <em>The New York Times</em>, 25 March 2000.</li>
+          <li>Joshua Glenn, "Conspiracy so immense", <em>The Boston Globe</em>, 7 December 2003 — the article that noted the one-step connection between George W. Bush and Osama bin Laden in the drawing's network.</li>
+          <li>"The 'Conspiracy' Art of Mark Lombardi", NPR, 1 November 2003, including Robert Hobbs on the federal interest in the drawings.</li>
+          <li>The Museum of Modern Art, artist page and collection holdings. Twenty drawings are in the collection; ten are at the Whitney Museum of American Art.</li>
+        </ol>
+        <p style="font-size:.86rem;color:var(--ink-2);font-style:italic;">This page is a teaching reading, not an investigative report. It repeats relationships as they appear in the published sources above and in contemporaneous business reporting; it makes no independent findings, and nothing on this page should be read as an allegation of wrongdoing by any person or institution named.</p>
+      </div>
+      <div>
+        <div class="margin-note">
+          <p><span class="label">Where to look next</span>Lombardi's other sheets follow the same logic through different paperwork: the Bank of Credit and Commerce International; the World Finance Corporation of Florida; Nugan Hand; the Banco Nazionale del Lavoro; the savings-and-loan collapses of the 1980s.</p>
+          <p>The point of the series is that the method is indifferent to the subject's fame. Any institution with filings will do.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== WORKSHOP ===================== -->
+<section class="page" id="workshop" hidden>
+  <div class="shell post-head">
+    <p class="label label--rust">The Workshop · A worktable</p>
+    <h1>Build a network you can defend</h1>
+    <div class="post-meta">
+      <span>Choose a subject</span>
+      <span>Name its actors</span>
+      <span>Draw only what you can cite</span>
+      <span>Saves in this browser</span>
+    </div>
+  </div>
+
+  <div class="shell" style="padding-top:22px;padding-bottom:10px;">
+    <div class="prose" style="max-width:72ch;">
+      <p>This is a worktable, not a toy. You cannot add a line without saying what the relationship is, and you cannot finish without noticing how many of your actors have a source beside them. Work small: eight to twelve names will hold more argument than forty.</p>
+    </div>
+  </div>
+
+  <div class="shell" style="padding-bottom:46px;">
+    <div class="ws">
+      <div>
+        <div class="ws-bar">
+          <div class="ws-bar__group">
+            <button type="button" class="chip is-active" data-mode="move">Select &amp; move</button>
+            <button type="button" class="chip" data-mode="connect">Draw connection</button>
+          </div>
+          <div class="ws-bar__group">
+            <div class="ws-zoom" aria-label="Zoom">
+              <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+              <span id="zoom-level">1.0×</span>
+              <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+            </div>
+            <button type="button" class="btn btn--ghost" id="export-svg">Export .svg</button>
+          </div>
+        </div>
+
+        <div class="sheet-wrap">
+          <svg id="sheet" viewBox="0 0 1000 700" preserveAspectRatio="xMidYMid meet" aria-label="Your narrative structure">
+            <defs>
+              <style>
+                .node__shape{fill:#fbf7ee;stroke:#17150f;stroke-width:1.5;stroke-linejoin:round}
+                .node--person .node__shape{fill:#17150f}
+                .node__label{font-family:Archivo,Helvetica,Arial,sans-serif;font-size:15px;fill:#17150f;paint-order:stroke;stroke:#fbf7ee;stroke-width:4px;stroke-linejoin:round}
+                .node__halo{fill:none;stroke:#94382a;stroke-width:1.2;stroke-dasharray:3 4}
+                .node__halo--slate{stroke:#33505f}
+                .edge__line{fill:none;stroke:#3d392e;stroke-width:1.25;stroke-linecap:round}
+                .edge.is-selected .edge__line{stroke:#94382a;stroke-width:1.9}
+                .edge--dashed .edge__line{stroke-dasharray:7 5}
+                .edge__label{font-family:Archivo,Helvetica,Arial,sans-serif;font-size:12.5px;fill:#3d392e;text-anchor:middle;paint-order:stroke;stroke:#fbf7ee;stroke-width:5px;stroke-linejoin:round}
+                .edge.is-selected .edge__label{fill:#94382a}
+                .sheet-title{font-family:Spectral,Georgia,serif;font-size:17px;font-style:italic;fill:#3d392e}
+              </style>
+              <marker id="m-end-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M1,1 L9,5 L1,9" fill="none" stroke="#3d392e" stroke-width="1.4"/>
+              </marker>
+              <marker id="m-start-ink" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M9,1 L1,5 L9,9" fill="none" stroke="#3d392e" stroke-width="1.4"/>
+              </marker>
+              <marker id="m-end-rust" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M1,1 L9,5 L1,9" fill="none" stroke="#94382a" stroke-width="1.5"/>
+              </marker>
+              <marker id="m-start-rust" viewBox="0 0 10 10" refX="1" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+                <path d="M9,1 L1,5 L9,9" fill="none" stroke="#94382a" stroke-width="1.5"/>
+              </marker>
+            </defs>
+            <rect width="1000" height="700" fill="#fbf7ee"/>
+            <text id="sheet-title" class="sheet-title" x="40" y="46">Untitled study</text>
+            <text id="sheet-sub" class="sheet-title" x="40" y="68" style="font-size:13px"></text>
+            <line x1="40" y1="82" x2="960" y2="82" stroke="#17150f" stroke-width="0.8"/>
+            <g id="graph"></g>
+            <g id="empty">
+              <text x="500" y="332" text-anchor="middle" class="sheet-title" style="font-size:15px;fill:rgba(23,21,15,.45)">Choose a starter on the right, or add an actor to begin.</text>
+              <text x="500" y="358" text-anchor="middle" class="sheet-title" style="font-size:13px;fill:rgba(23,21,15,.32)">Every line needs a verb and a source. Everything else is decoration.</text>
+            </g>
+            <text x="40" y="676" style="font-family:Archivo,Helvetica,sans-serif;font-size:10.5px;letter-spacing:2px;fill:rgba(23,21,15,.42)">THE LOMBARDI METHOD · WORKSHOP SHEET</text>
+          </svg>
+          <p class="sheet-hint" id="hint">Click a name to edit it. Drag to move it. Click a curved line to change its verb, its direction, or its line weight.</p>
+        </div>
+      </div>
+
+      <aside class="dossier">
+        <div class="dossier__block">
+          <h2>Start</h2>
+          <label class="field">
+            <span>Load a starter sheet</span>
+            <select id="preset">
+              <option value="">Choose a worked example…</option>
+              <option value="container">The shipping container, 1956–68</option>
+              <option value="composite">A composite specimen (invented)</option>
+            </select>
+          </label>
+          <p style="margin:8px 0 10px;font-size:.82rem;color:var(--ink-2);font-style:italic;">Starters are scaffolding, not evidence: check every line yourself before you cite it.</p>
+          <button type="button" class="btn btn--ghost" id="clear-sheet" style="width:100%;justify-content:center;">Clear sheet</button>
+        </div>
+
+        <div class="dossier__block">
+          <h2>The study</h2>
+          <label class="field"><span>Subject</span><input type="text" id="subject" placeholder="The fire hydrant on my street" autocomplete="off"></label>
+          <label class="field"><span>Period</span><input type="text" id="period" placeholder="ca. 1998–2011" autocomplete="off"></label>
+          <p class="label" style="margin:14px 0 6px;">Subject prompts</p>
+          <div class="ws-bar__group">
+            <button type="button" class="chip" data-prompt="An ordinary object">Object</button>
+            <button type="button" class="chip" data-prompt="A building">Place</button>
+            <button type="button" class="chip" data-prompt="A company">Company</button>
+            <button type="button" class="chip" data-prompt="An event">Event</button>
+            <button type="button" class="chip" data-prompt="A public figure">Person</button>
+          </div>
+        </div>
+
+        <div class="dossier__block">
+          <h2>Add an actor</h2>
+          <form id="node-form" autocomplete="off">
+            <label class="field"><span>Name</span><input type="text" id="node-name" placeholder="Who or what" required></label>
+            <div class="row2">
+              <label class="field">
+                <span>Kind</span>
+                <select id="node-kind">
+                  <option value="person">Individual</option>
+                  <option value="org">Organisation</option>
+                  <option value="event">Event</option>
+                  <option value="document">Document</option>
+                </select>
+              </label>
+              <label class="field"><span>Source</span><input type="text" id="node-source" placeholder="Filing, p. 4" autocomplete="off"></label>
+            </div>
+            <button type="submit" class="btn" style="width:100%;justify-content:center;">Add to the sheet</button>
+          </form>
+        </div>
+
+        <div class="dossier__block">
+          <h2>Actors on the sheet</h2>
+          <ul class="entity-list" id="entity-list"></ul>
+        </div>
+
+        <div class="dossier__block">
+          <h2>Selected</h2>
+          <div id="selection"><p class="reading" style="margin:0;">Nothing selected. Click a name or a line.</p></div>
+        </div>
+
+        <div class="dossier__block">
+          <h2>The reading</h2>
+          <div class="reading" id="reading"></div>
+          <button type="button" class="btn btn--ghost" id="copy-caption" style="width:100%;justify-content:center;margin-top:10px;">Copy caption</button>
+        </div>
+
+        <div class="dossier__block">
+          <h2>Notation</h2>
+          <ul class="legend">
+            <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5" fill="#17150f"/></svg>individual</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="3" width="10" height="10" fill="none" stroke="#17150f" stroke-width="1.4"/></svg>organisation</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8,1 L15,8 L8,15 L1,8 Z" fill="none" stroke="#17150f" stroke-width="1.4"/></svg>event</li>
+            <li><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="5" width="12" height="7" fill="none" stroke="#17150f" stroke-width="1.4"/></svg>document</li>
+            <li><svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true"><line x1="2" y1="8" x2="22" y2="8" stroke="#3d392e" stroke-width="1.2"/></svg>a record states it</li>
+            <li><svg width="24" height="16" viewBox="0 0 24 16" aria-hidden="true"><line x1="2" y1="8" x2="22" y2="8" stroke="#3d392e" stroke-width="1.2" stroke-dasharray="5 4"/></svg>a report alleges it</li>
+          </ul>
+        </div>
+
+        <div class="dossier__block">
+          <h2>Five checks before you call it finished</h2>
+          <ul class="checklist">
+            <li><input type="checkbox" id="c1"><label for="c1"><span>Every line has a verb you could put in a sentence.</span></label></li>
+            <li><input type="checkbox" id="c2"><label for="c2"><span>Every dashed line says "reported", not "fact".</span></label></li>
+            <li><input type="checkbox" id="c3"><label for="c3"><span>Every actor has a source beside it.</span></label></li>
+            <li><input type="checkbox" id="c4"><label for="c4"><span>The page can be read in one sitting.</span></label></li>
+            <li><input type="checkbox" id="c5"><label for="c5"><span>The title carries a date range.</span></label></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <div class="shell">
+    <div class="callout">
+      <p>The sheet lives in this browser only. When it is finished, export the <em>.svg</em> and keep it with your notes.</p>
+      <a class="btn btn--ghost" href="#method">Back to the five steps</a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ===================== DISPATCHES ===================== -->
+<section class="page" id="dispatches" hidden>
+  <div class="shell post-head">
+    <p class="label label--rust">Dispatches · The notebook</p>
+    <h1>Notes on looking, filing and drawing</h1>
+    <div class="post-meta">
+      <span>Five entries</span>
+      <span>Reading time 27 min in all</span>
+      <span>Read one, then do the exercise</span>
+    </div>
+  </div>
+
+  <div class="shell section" style="padding-top:22px;padding-bottom:0;">
+    <div class="two-col">
+      <div class="prose" style="max-width:60ch;">
+        <p>Short essays on the practice rather than the artist: how to keep an archive, how to grade certainty with a line, how to read a curve, and where a drawing has to stop and let a sentence take over. Each one can be done at a table with paper.</p>
+      </div>
+      <div class="margin-note">
+        <p><span class="label">How to use these</span>Read one, then do the exercise at the end of it before reading the next. The method is learned by hand, and reading about it is only the introduction.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="shell">
+    <article class="post-body" id="post-index-cards" style="padding-bottom:12px;">
+      <p class="label label--rust">Method · 12 January · 6 min read</p>
+      <h2>Fourteen Thousand Index Cards</h2>
+      <p>Somewhere between ten and fifteen thousand index cards. The number usually given is fourteen and a half thousand, and it is repeated so often that it has become a fact about the artist rather than about the research. What matters is not the count. It is that the count was possible at all.</p>
+      <p>An index card is a small commitment. There is room for one assertion, a name, a date, and a source — and not quite enough room for a paragraph of your own opinions. That constraint is the whole technology. When a card is full, you have a fact. When it is not full, you have a note to yourself, which is a different object and should live in a different box.</p>
+      <h2>What goes on the card</h2>
+      <p>The card carries the smallest unit that can still be true or false. Not “Harken Energy and the Bahrain deal”, but: <em>Harken Energy was awarded an offshore drilling concession by Bahrain in 1989.</em> One sentence, one verb, a date. Then the source: the publication, the date of the article, and — this is the part people skip — the page or paragraph where the sentence appears.</p>
+      <p>Two names may share a card if the card is about a relationship: <em>James R. Bath invested in Arbusto Energy in 1979, according to reporting that described the funds as coming from Saudi investors.</em> That sentence contains three names, one year, one verb, and one qualifier. It is a card.</p>
+      <h2>The box is the point</h2>
+      <p>Lombardi's cards apparently began overwhelming him — the network grew faster than his memory could hold it — and that is exactly when the drawing became necessary. The floor layout of the cards, the sorting, the physical arrangement: this was not a metaphor for thinking. It was thinking, done with the hands, at a scale the head could not manage.</p>
+      <blockquote>I was writing several pieces at the time and found the charts a useful, quick reference to the material at hand.<cite>Mark Lombardi, on the first charts</cite></blockquote>
+      <p>You can reproduce the technology this week, without a scandal. Buy a box of cards. Give each one a fact and a source. At forty cards, lay them out on a table and see which names appear three times or more. Those names are your nodes. The relationships between them are your lines. If nothing appears three times, you do not yet have a drawing; you have a reading list.</p>
+      <h2>The boring part is the method</h2>
+      <p>There is no shortcut that preserves the result. Search engines will give you a thousand statements about any institution in an afternoon, and almost none of them will tell you where the statement came from. A diagram built on those is a diagram of search results. A diagram built on cards is a diagram of the world as it has been recorded — incomplete, unevenly lit, and far more interesting.</p>
+    </article>
+
+    <article class="post-body" id="post-red" style="border-top:1px solid var(--rule);padding-top:28px;">
+      <p class="label label--rust">Evidence · 28 January · 5 min read</p>
+      <h2>Red Is a Citation, Not a Mood</h2>
+      <p>The red annotations in Lombardi's sheets look, at first glance, like the artist's hand letting go: a spot of warmth in a grey mesh, a little flourish. They are not. Robert Hobbs, writing for the 2003 exhibition, described them as court judgments and dollar amounts — actual figures that had been established. Red meant <em>this is the hardest kind of fact I have</em>.</p>
+      <blockquote>Certain things that are listed in the drawing are in red. These represent court judgments, actual dollar amounts. That is verifiable information.<cite>Robert Hobbs, <em>Mark Lombardi: Global Networks</em></cite></blockquote>
+      <p>Once you know that, the sparseness becomes legible. Whole regions of a sheet have no red at all. That is not restraint for its own sake; it is an accurate report of how much of the story was ever settled in a courtroom or priced in a filing.</p>
+      <h2>Colour is a claim</h2>
+      <p>The lesson travels badly to other hands. Most of us reach for colour to make a diagram clearer — one hue per decade, one hue per sector, a highlight for the good guys. But in a drawing whose subject is evidence, each colour has to mean something a reader can test. If blue means “finance”, a reader may reasonably ask which document says so. If red means “guilty”, you have made an accusation in a medium that cannot be cross-examined.</p>
+      <p>A workable scheme has two or three levels and no more:</p>
+      <ul>
+        <li><strong>Ink, solid.</strong> A relationship a document states plainly.</li>
+        <li><strong>Ink, dashed.</strong> A relationship a report alleges, or one you could only partially establish.</li>
+        <li><strong>Red.</strong> A quantity or a judgment — something with a number or a ruling attached.</li>
+      </ul>
+      <p>Write the key on the sheet, small, in a corner. A legend is not a caption; it is an instruction manual for reading your claims.</p>
+      <h2>Try it backwards</h2>
+      <p>Take a diagram you have already made — any diagram, from any context — and remove every colour. Then add colour back only where you can name the source that justifies it. Most drawings lose almost all of their colour. What remains is the part of the drawing that was doing evidentiary work, and it is usually the part that was hardest to make.</p>
+      <p>That is the red in Lombardi's sheets: not decoration, and not emphasis, but a footnote made visible.</p>
+    </article>
+
+    <article class="post-body" id="post-curves" style="border-top:1px solid var(--rule);padding-top:28px;">
+      <p class="label label--rust">Composition · 9 February · 4 min read</p>
+      <h2>How to Read a Curve</h2>
+      <p>Why are Lombardi's lines curved? The usual answer is that they are beautiful, which is true and unhelpful. The practical answer is that a straight line between two names in a crowded field will pass through a third name, and a drawing that runs a line through an uninvolved party has made a false statement by accident.</p>
+      <p>A bow lets an arc go around a cluster. Two relationships between the same pair can be drawn as two bows, one above and one below, so that a loan and a shareholding do not collapse into a single ambiguous line. And a bow leaves a stretch of curve where a label can sit without covering anything.</p>
+      <h2>Reading a sheet</h2>
+      <p>When you look at a Lombardi drawing, read in this order:</p>
+      <ol>
+        <li><strong>Find the dense place.</strong> The node with the most lines is the argument's centre of gravity — often a bank, sometimes a holding company, rarely a famous person.</li>
+        <li><strong>Follow the arrows.</strong> Direction is not decoration. A reversed arrow turns a lender into a borrower and a subsidiary into a parent.</li>
+        <li><strong>Read the verbs.</strong> The small labels along the arcs are the drawing's sentences. Read them aloud in sequence; if they do not form a story, the drawing is a list.</li>
+        <li><strong>Notice the interruptions.</strong> A dashed or broken line means the chain was not fully established. The gaps are the artist telling you where the record ran out.</li>
+        <li><strong>Look at the empty regions.</strong> Where the page is blank, the evidence was thin. A crowded sheet is not a better sheet.</li>
+      </ol>
+      <h2>One paragraph, three nodes</h2>
+      <p>Take any paragraph from a newspaper's business pages and reduce it to three nodes and two arrows. You will find that the paragraph is usually about a fourth thing it never names — a regulator, a market, a deadline — and that this unnamed thing is doing most of the work. Drawing the paragraph is the fastest way to discover what it left out.</p>
+      <p>Then draw the same paragraph again, adding the missing node. You now have a drawing that is more complete than its source, which is the moment research becomes composition.</p>
+    </article>
+
+    <article class="post-body" id="post-accusation" style="border-top:1px solid var(--rule);padding-top:28px;">
+      <p class="label label--rust">Ethics · 21 February · 7 min read</p>
+      <h2>The Difference Between a Diagram and an Accusation</h2>
+      <p>There is a failure mode built into this method, and it is worth naming plainly. A drawing of names and lines looks like proof. It has the visual grammar of the briefing slide, the org chart, the investigation board with string between the pins. A viewer who does not read the labels will see guilt arranged in a pleasing pattern.</p>
+      <p>Lombardi's own answer to this was structural. A line recorded a relationship he could cite — <em>these two names appear together in this document, in this way</em> — and nothing more. The drawings were dense with relationships and, deliberately, almost never dense with conclusions. Where a conclusion was needed, it went into the title, the caption, or the exhibition text, in sentences that could be argued with.</p>
+      <h2>Four practices</h2>
+      <p><strong>Say what the line is.</strong> Not “connected to”, which is the emptiest verb in the language, but <em>was employed by</em>, <em>lent money to</em>, <em>sat on the board of</em>, <em>was named in the filing of</em>. If the verb will not come, the line is not ready.</p>
+      <p><strong>Grade your certainty in public.</strong> Solid for a record, dashed for a report, dotted for a claim you are still chasing. Put the key on the page. A reader who knows your notation can audit your drawing.</p>
+      <p><strong>Publish the sources, not just the shape.</strong> A drawing without its notes is an assertion. The notes are what make it research.</p>
+      <p><strong>State the claim you are not making.</strong> One sentence in the caption: <em>this drawing records documented business relationships and does not allege that any of them was unlawful.</em> It will feel clumsy to write and it is the most important sentence on the page.</p>
+      <h2>The lesson of the inquiry</h2>
+      <p>After September 2001, an FBI agent asked the Whitney Museum to see one of Lombardi's drawings — <em>BCCI-ICIC &amp; FAB, 1972–1991</em> — in order to trace financial networks around Osama bin Laden. The story is often told as an irony about an artist nobody read while he was alive.</p>
+      <p>Read it instead as a description of what the drawings were. The agent did not want Lombardi's opinion, and did not treat the sheet as proof of anything. He wanted a map of documented relationships, with dates, that could tell an investigator where to look. That is exactly what a diagram can honestly be — and exactly where its authority stops.</p>
+      <p>So draw the relationship. Write the source beside it. And then write, in ordinary words, the thing you are not saying. The line is the claim; the caption is the argument; the silence around it is the ethics.</p>
+    </article>
+
+    <article class="post-body" id="post-hydrant" style="border-top:1px solid var(--rule);padding-top:28px;">
+      <p class="label label--rust">Observation · 3 March · 5 min read</p>
+      <h2>An Ordinary Subject: the Fire Hydrant</h2>
+      <p>Pick the least interesting object within walking distance. A fire hydrant is a good candidate: municipal, dull, and entirely the product of decisions taken by people you will never meet.</p>
+      <p>Observation first. The hydrant has a maker's name cast into the barrel and a date. It has a paint scheme, which in most cities encodes the flow rate available at that point in the main. It has a model number, a bolt pattern, a direction of opening. None of this is knowledge you have yet; all of it is a set of questions you can write down in ten minutes standing on the pavement.</p>
+      <h2>Then the paperwork</h2>
+      <p>The questions lead to records. A water authority keeps a capital programme and an asset register. A city keeps procurement records and council minutes. A manufacturer keeps catalogues, patents and specifications. A standards body publishes the thread and coupling standards that let one city's hose fit another city's hydrant. An insurer keeps loss records, and a fire service keeps incident reports that mention whether the hydrant worked.</p>
+      <p>None of these is a scandal. Together they are a network: a factory, a procurement office, a water main, an inspection regime, a standard, a budget line. Draw it and you have described how a city maintains a piece of life-saving equipment — which is a story about money and responsibility, told without a villain.</p>
+      <h2>Why start here</h2>
+      <p>Because a hydrant will not tempt you into a conclusion. With a famous subject you already know the story you want the drawing to tell, and the temptation is to select only the relationships that confirm it. With a hydrant you have no story, so the drawing has to be built from what the records actually give you. That is the condition under which the method works.</p>
+      <p>Do this once a month with a different ordinary thing — a bus shelter, a charity shop's lease, the scaffolding on your street — and the practice transfers. Lombardi's subjects were dramatic; his method was not. It was clerical, patient, and available to anyone willing to keep the receipts.</p>
+      <h2>A first card</h2>
+      <p><em>The hydrant on [street] carries the maker's name and a casting date; the paint colour indicates the flow available from the main, per [water authority] practice.</em> Source: the object, photographed, plus the authority's published hydrant colour code. That is one card. Fourteen thousand more is a career; forty is a drawing.</p>
+    </article>
+  </div>
+</section>
+
+</main>
+
+
+<footer class="colophon shell">
+  <div>
+    <h2>About this journal</h2>
+    <p>An independent, non-commercial study project on research-based drawing, built after the practice of Mark Lombardi (1951–2000). Not affiliated with the artist's estate, his galleries, or any museum.</p>
+  </div>
+  <div>
+    <h2>Sources</h2>
+    <p>Facts about Lombardi's life and work follow Robert Hobbs and Judith Richards, <em>Mark Lombardi: Global Networks</em> (Independent Curators International, 2003), and published obituaries and reviews. Read the <a href="#sources">full source note</a>.</p>
+  </div>
+  <div>
+    <h2>Colophon</h2>
+    <p>Set in Spectral and Archivo. Drawn in SVG. No analytics, no cookies, no accounts; the workshop stores your sheet in this browser only.</p>
+    <p><a href="#workshop">Workshop</a> · <a href="#dispatches">Dispatches</a> · <a href="#method">Method</a></p>
+  </div>
+</footer>
+
+<script>
+/* ---------- page router ---------------------------------- */
+(function(){
+  var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+
+  function show(id){
+    var target = null;
+    for (var i = 0; i < pages.length; i++) if (pages[i].id === id) target = pages[i];
+    if (!target) return false;
+    pages.forEach(function(page){ page.hidden = page !== target; });
+    navLinks.forEach(function(link){
+      if (link.getAttribute('href') === '#' + id) link.setAttribute('aria-current', 'page');
+      else link.removeAttribute('aria-current');
+    });
+    return true;
+  }
+
+  function route(){
+    var hash = '';
+    try { hash = decodeURIComponent(window.location.hash.replace(/^#/, '')); } catch (err) { hash = ''; }
+    if (!hash) { show('cover'); window.scrollTo(0, 0); return; }
+    var el = document.getElementById(hash);
+    if (!el) { show('cover'); window.scrollTo(0, 0); return; }
+    var page = el.closest ? el.closest('.page') : null;
+    var pageId = page ? page.id : (el.classList.contains('page') ? el.id : 'cover');
+    var isPageItself = el.id === pageId;
+    if (!show(pageId)) { show('cover'); return; }
+    if (isPageItself) window.scrollTo(0, 0);
+    else setTimeout(function(){ el.scrollIntoView(); }, 0);
+  }
+
+  window.addEventListener('hashchange', route);
+  route();
+})();
+
+/* ---------- case-study hover ----------------------------- */
+(function(){
+  var svg = document.getElementById('plateDiagram');
+  if (!svg) return;
+  var nodes = Array.prototype.slice.call(svg.querySelectorAll('g.node'));
+  var edges = Array.prototype.slice.call(svg.querySelectorAll('g.edge'));
+  function clear(){
+    svg.classList.remove('is-focused');
+    nodes.forEach(function(n){ n.classList.remove('is-lit'); });
+    edges.forEach(function(e){ e.classList.remove('is-lit'); });
+  }
+  nodes.forEach(function(node){
+    var id = node.getAttribute('data-node');
+    node.addEventListener('pointerenter', function(){
+      clear();
+      svg.classList.add('is-focused');
+      node.classList.add('is-lit');
+      edges.forEach(function(edge){
+        var a = edge.getAttribute('data-a'), b = edge.getAttribute('data-b');
+        if (a !== id && b !== id) return;
+        edge.classList.add('is-lit');
+        var other = a === id ? b : a;
+        var el = svg.querySelector('g.node[data-node="' + other + '"]');
+        if (el) el.classList.add('is-lit');
+      });
+    });
+    node.addEventListener('pointerleave', clear);
+  });
+})();
+
+/* ---------- the workshop --------------------------------- */
+(function(){
+  var W = 1000, H = 700, KEY = 'lombardi-single-workshop', ZOOMS = [1, 1.5, 2.2];
+  var state = { subject: '', period: '', nodes: [], edges: [], seq: 1 };
+  var ui = { mode: 'move', sel: null, pend: null, drag: null, zi: 0 };
+
+  var svg = document.getElementById('sheet');
+  var graph = document.getElementById('graph');
+  var titleEl = document.getElementById('sheet-title');
+  var subEl = document.getElementById('sheet-sub');
+  var emptyEl = document.getElementById('empty');
+  var hintEl = document.getElementById('hint');
+  var selEl = document.getElementById('selection');
+  var listEl = document.getElementById('entity-list');
+  var readEl = document.getElementById('reading');
+  var subjectEl = document.getElementById('subject');
+  var periodEl = document.getElementById('period');
+  var presetEl = document.getElementById('preset');
+  var copyEl = document.getElementById('copy-caption');
+  if (!svg || !graph || !subjectEl) return;
+
+  var HINTS = {
+    move: 'Click a name to edit it. Drag to move it. Click a curved line to change its verb, its direction, or its line weight.',
+    connect: 'Click the first actor, then the second. Then give the line a verb — a line without a verb is a suspicion.',
+    pending: 'Now click the second actor. To cancel, click the same name again or press Escape.'
+  };
+
+  var PRESETS = {
+    container: {
+      subject: 'The shipping container', period: 'ca. 1956–68',
+      nodes: [['Malcom McLean','person'],['McLean Trucking','org'],['Pan-Atlantic Steamship','org'],['Ideal X','event'],['Port Newark','org'],['Port of Houston','org'],['Matson Navigation','org'],['Sea-Land Service','org']],
+      positions: [[220,180],[120,330],[330,300],[430,150],[540,270],[620,450],[790,230],[520,500]],
+      edges: [[0,1,'founded, 1934','solid','forward'],[0,2,'purchased, 1955','solid','forward'],[2,3,'converted tanker','solid','forward'],[3,4,'sailing, April 1956','solid','forward'],[3,5,'arrival, 26 April 1956','solid','forward'],[2,7,'renamed, 1960','solid','forward'],[6,7,'rival service','dashed','none']]
+    },
+    composite: {
+      subject: 'A composite specimen: the water contract', period: '1998–2011 (invented)',
+      nodes: [['City utilities board','org'],['Meridian Water plc','org'],['Councillor R., chair','person'],['Halcrow & Stead','org'],['Northbank bond underwriter','org'],['Regional regulator','org'],['The Ledger','org'],['Residents’ association','org']],
+      positions: [[240,180],[430,140],[180,340],[400,330],[630,220],[660,430],[300,480],[120,480]],
+      edges: [[0,1,'operating contract, 1998','solid','forward'],[2,0,'chair, 1998–2011','solid','forward'],[1,3,'engineering subcontract','solid','forward'],[1,4,'bond issue, 2003','solid','forward'],[4,5,'filing, 2004','dashed','forward'],[6,1,'reported, 2009','dashed','forward'],[7,2,'constituents','dashed','none'],[0,3,'procurement','dashed','forward']]
+    }
+  };
+
+  function round(n){ return Math.round(n * 10) / 10; }
+  function clamp(n, a, b){ return Math.min(b, Math.max(a, n)); }
+  function esc(v){
+    return String(v == null ? '' : v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+  }
+  function slug(v){
+    return String(v || '').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,60) || 'lombardi-study';
+  }
+  function getNode(id){
+    for (var i = 0; i < state.nodes.length; i++) if (state.nodes[i].id === id) return state.nodes[i];
+    return null;
+  }
+  function getEdge(id){
+    for (var i = 0; i < state.edges.length; i++) if (state.edges[i].id === id) return state.edges[i];
+    return null;
+  }
+  function selectedIs(type, id){
+    return !!ui.sel && ui.sel.type === type && ui.sel.id === id;
+  }
+  function option(value, label, current){
+    return '<option value="' + value + '"' + (value === current ? ' selected' : '') + '>' + label + '</option>';
+  }
+  function setHint(text){ if (hintEl) hintEl.textContent = text; }
+
+  function trimToward(point, cx, cy, r){
+    var dx = cx - point.x, dy = cy - point.y;
+    var len = Math.sqrt(dx * dx + dy * dy) || 1;
+    return { x: point.x + (dx / len) * r, y: point.y + (dy / len) * r };
+  }
+
+  function curveGeometry(a, b, bow){
+    var dx = b.x - a.x, dy = b.y - a.y;
+    var len = Math.sqrt(dx * dx + dy * dy) || 1;
+    var nx = -dy / len, ny = dx / len;
+    var off = Math.min(120, len * 0.22) * (bow || 1);
+    var cx = (a.x + b.x) / 2 + nx * off;
+    var cy = (a.y + b.y) / 2 + ny * off;
+    var s = trimToward(a, cx, cy, 17);
+    var e = trimToward(b, cx, cy, 17);
+    return {
+      d: 'M' + round(s.x) + ',' + round(s.y) + ' Q' + round(cx) + ',' + round(cy) + ' ' + round(e.x) + ',' + round(e.y),
+      lx: 0.25 * s.x + 0.5 * cx + 0.25 * e.x,
+      ly: 0.25 * s.y + 0.5 * cy + 0.25 * e.y
+    };
+  }
+
+  function freeSpot(){
+    var best = null;
+    for (var i = 0; i < 80; i++){
+      var x = 160 + Math.random() * (W - 400);
+      var y = 150 + Math.random() * (H - 320);
+      var spacing = 10000;
+      for (var j = 0; j < state.nodes.length; j++){
+        var dx = state.nodes[j].x - x, dy = state.nodes[j].y - y;
+        spacing = Math.min(spacing, Math.sqrt(dx * dx + dy * dy));
+      }
+      if (spacing > 130) return { x: x, y: y };
+      if (!best || spacing > best.spacing) best = { x: x, y: y, spacing: spacing };
+    }
+    return best || { x: 400, y: 300 };
+  }
+
+  function shapeMarkup(kind){
+    if (kind === 'person') return '<circle class="node__shape" r="7"/>';
+    if (kind === 'org') return '<rect class="node__shape" x="-7" y="-7" width="14" height="14"/>';
+    if (kind === 'event') return '<path class="node__shape" d="M0,-8 L8,0 L0,8 L-8,0 Z"/>';
+    return '<rect class="node__shape" x="-9" y="-6" width="18" height="12"/>';
+  }
+
+  function render(){
+    var out = [];
+    state.edges.forEach(function(edge){
+      var a = getNode(edge.a), b = getNode(edge.b);
+      if (!a || !b) return;
+      var geo = curveGeometry(a, b, edge.bow);
+      var sel = selectedIs('edge', edge.id);
+      var markers = '';
+      if (edge.arrow === 'forward' || edge.arrow === 'both') markers += ' marker-end="url(#' + (sel ? 'm-end-rust' : 'm-end-ink') + ')"';
+      if (edge.arrow === 'back' || edge.arrow === 'both') markers += ' marker-start="url(#' + (sel ? 'm-start-rust' : 'm-start-ink') + ')"';
+      out.push(
+        '<g class="edge' + (edge.style === 'dashed' ? ' edge--dashed' : '') + (sel ? ' is-selected' : '') + '" data-edge="' + edge.id + '">' +
+          '<path class="edge__hit" d="' + geo.d + '"/>' +
+          '<path class="edge__line" d="' + geo.d + '"' + markers + '/>' +
+          (edge.label ? '<text class="edge__label" x="' + round(geo.lx) + '" y="' + round(geo.ly) + '">' + esc(edge.label) + '</text>' : '') +
+        '</g>'
+      );
+    });
+    state.nodes.forEach(function(node){
+      var sel = selectedIs('node', node.id);
+      var pend = ui.pend === node.id;
+      var anchorEnd = node.x > W - 215;
+      out.push(
+        '<g class="node node--' + node.kind + '" data-node="' + node.id + '" transform="translate(' + round(node.x) + ',' + round(node.y) + ')">' +
+          shapeMarkup(node.kind) +
+          (sel || pend ? '<circle class="node__halo' + (pend ? ' node__halo--slate' : '') + '" r="15"/>' : '') +
+          '<text class="node__label" x="' + (anchorEnd ? -15 : 15) + '" y="5" text-anchor="' + (anchorEnd ? 'end' : 'start') + '">' + esc(node.label) + '</text>' +
+        '</g>'
+      );
+    });
+    graph.innerHTML = out.join('');
+    titleEl.textContent = state.subject || 'Untitled study';
+    subEl.textContent = state.period || '';
+    if (emptyEl) emptyEl.style.display = state.nodes.length ? 'none' : '';
+  }
+
+  function buildList(){
+    if (!state.nodes.length){
+      listEl.innerHTML = '<li style="cursor:default;border:0;color:var(--ink-3);">No actors yet.</li>';
+      return;
+    }
+    listEl.innerHTML = state.nodes.map(function(node){
+      var glyph = node.kind === 'person' ? '●' : node.kind === 'org' ? '■' : node.kind === 'event' ? '◆' : '▬';
+      var src = typeof node.source === 'string' ? node.source.trim() : '';
+      return '<li data-pick="' + node.id + '"' + (selectedIs('node', node.id) ? ' class="is-active"' : '') + '>' +
+        '<span class="glyph">' + glyph + '</span>' +
+        '<span class="name">' + esc(node.label) + '</span>' +
+        '<span class="src' + (src ? '' : ' is-empty') + '">' + (src ? 'src' : 'no src') + '</span>' +
+      '</li>';
+    }).join('');
+  }
+
+  function buildReading(){
+    var n = state.nodes.length, m = state.edges.length, sourced = 0, counts = {};
+    state.nodes.forEach(function(node){ if (typeof node.source === 'string' && node.source.trim()) sourced++; });
+    state.edges.forEach(function(edge){
+      counts[edge.a] = (counts[edge.a] || 0) + 1;
+      counts[edge.b] = (counts[edge.b] || 0) + 1;
+    });
+    var topId = null, topCount = 0;
+    Object.keys(counts).forEach(function(id){
+      if (counts[id] > topCount){ topCount = counts[id]; topId = id; }
+    });
+    var top = topId ? getNode(topId) : null;
+    var caption = (state.subject || 'Untitled study') + (state.period ? ', ' + state.period : '') + '. Ink on paper, ' + W + ' × ' + H + '.';
+    var html = '<p><strong>' + n + '</strong> ' + (n === 1 ? 'actor' : 'actors') + ', <strong>' + m + '</strong> ' + (m === 1 ? 'relation' : 'relations') + '.</p>';
+    if (top && topCount > 0) html += '<p>Most connected: <strong>' + esc(top.label) + '</strong>, with ' + topCount + ' ' + (topCount === 1 ? 'line' : 'lines') + '.</p>';
+    if (n > 0) html += '<p>Sources recorded for <strong>' + sourced + '</strong> of ' + n + ' actors' + (sourced < n ? ' — the gaps are part of the drawing.' : '.') + '</p>';
+    html += '<span class="cap" id="caption-text">' + esc(caption) + '</span>';
+    readEl.innerHTML = html;
+  }
+
+  function updateReading(){ buildReading(); save(); }
+
+  /* selection panel */
+  function buildSelection(){
+    if (!ui.sel){
+      selEl.innerHTML = '<p class="reading" style="margin:0;">Nothing selected. Click a name or a line.</p>';
+      return;
+    }
+    if (ui.sel.type === 'node'){
+      var node = getNode(ui.sel.id);
+      if (!node){ ui.sel = null; buildSelection(); return; }
+      selEl.innerHTML =
+        '<label class="field"><span>Name</span><input type="text" id="sel-label" value="' + esc(node.label) + '"></label>' +
+        '<div class="row2">' +
+          '<label class="field"><span>Kind</span><select id="sel-kind">' +
+            option('person','Individual',node.kind) + option('org','Organisation',node.kind) +
+            option('event','Event',node.kind) + option('document','Document',node.kind) +
+          '</select></label>' +
+          '<label class="field"><span>Source</span><input type="text" id="sel-source" value="' + esc(node.source || '') + '" placeholder="Where you read it"></label>' +
+        '</div>' +
+        '<button type="button" class="btn btn--ghost" id="sel-delete" style="width:100%;justify-content:center;">Remove actor</button>';
+      var labelInput = document.getElementById('sel-label');
+      var kindSelect = document.getElementById('sel-kind');
+      var sourceInput = document.getElementById('sel-source');
+      labelInput.addEventListener('input', function(){
+        node.label = labelInput.value.trim() || 'Untitled';
+        render();
+        var item = listEl.querySelector('li[data-pick="' + node.id + '"] .name');
+        if (item) item.textContent = node.label;
+        buildReading();
+        save();
+      });
+      kindSelect.addEventListener('change', function(){
+        node.kind = kindSelect.value;
+        render(); buildList(); save();
+      });
+      sourceInput.addEventListener('input', function(){
+        node.source = sourceInput.value;
+        buildList(); buildReading(); save();
+      });
+      document.getElementById('sel-delete').addEventListener('click', function(){ removeNode(node.id); });
+      return;
+    }
+
+    var edge = getEdge(ui.sel.id);
+    if (!edge){ ui.sel = null; buildSelection(); return; }
+    var a = getNode(edge.a), b = getNode(edge.b);
+    selEl.innerHTML =
+      '<p class="small" style="margin:0 0 10px;">' + esc((a ? a.label : '?') + ' → ' + (b ? b.label : '?')) + '</p>' +
+      '<label class="field"><span>Relationship — the verb</span><input type="text" id="sel-edge-label" value="' + esc(edge.label) + '" placeholder="board seat, 1986–90"></label>' +
+      '<div class="row2">' +
+        '<label class="field"><span>Line</span><select id="sel-edge-style">' +
+          option('solid','Solid — a record states it',edge.style) +
+          option('dashed','Dashed — a report alleges it',edge.style) +
+        '</select></label>' +
+        '<label class="field"><span>Direction</span><select id="sel-edge-arrow">' +
+          option('forward','Forward →',edge.arrow) + option('back','Backward ←',edge.arrow) +
+          option('both','Both ↔',edge.arrow) + option('none','No arrow',edge.arrow) +
+        '</select></label>' +
+      '</div>' +
+      '<button type="button" class="btn btn--ghost" id="sel-edge-delete" style="width:100%;justify-content:center;">Remove link</button>';
+    var edgeLabel = document.getElementById('sel-edge-label');
+    edgeLabel.addEventListener('input', function(){ edge.label = edgeLabel.value; render(); save(); });
+    document.getElementById('sel-edge-style').addEventListener('change', function(){
+      edge.style = this.value; render(); save();
+    });
+    document.getElementById('sel-edge-arrow').addEventListener('change', function(){
+      edge.arrow = this.value; render(); save();
+    });
+    document.getElementById('sel-edge-delete').addEventListener('click', function(){ removeEdge(edge.id); });
+  }
+
+  function selectNode(id){
+    ui.sel = { type: 'node', id: id };
+    render(); buildSelection(); buildList();
+  }
+  function selectEdge(id){
+    ui.sel = { type: 'edge', id: id };
+    render(); buildSelection();
+    setHint('Write the relationship as a verb. Then ask what the record says: is this solid or dashed?');
+  }
+  function addNode(label, kind, source){
+    var spot = freeSpot();
+    var node = { id: 'n' + (state.seq++), label: label, kind: kind, source: source || '', x: spot.x, y: spot.y };
+    state.nodes.push(node);
+    ui.sel = { type: 'node', id: node.id };
+    render(); buildSelection(); buildList(); updateReading();
+  }
+  function removeNode(id){
+    state.nodes = state.nodes.filter(function(n){ return n.id !== id; });
+    state.edges = state.edges.filter(function(e){ return e.a !== id && e.b !== id; });
+    if (ui.pend === id) ui.pend = null;
+    ui.sel = null;
+    render(); buildSelection(); buildList(); updateReading();
+  }
+  function removeEdge(id){
+    state.edges = state.edges.filter(function(e){ return e.id !== id; });
+    ui.sel = null;
+    render(); buildSelection(); buildList(); updateReading();
+  }
+  function createEdge(aId, bId){
+    if (aId === bId) return;
+    var pair = 0;
+    state.edges.forEach(function(e){
+      if ((e.a === aId && e.b === bId) || (e.a === bId && e.b === aId)) pair++;
+    });
+    var edge = {
+      id: 'e' + (state.seq++), a: aId, b: bId, label: '', style: 'solid', arrow: 'forward',
+      bow: (pair % 2 === 0 ? 1 : -1) * (1 + Math.floor(pair / 2))
+    };
+    state.edges.push(edge);
+    ui.sel = { type: 'edge', id: edge.id };
+    render(); buildSelection(); buildList(); updateReading();
+    setTimeout(function(){
+      var field = document.getElementById('sel-edge-label');
+      if (field) field.focus();
+    }, 30);
+  }
+
+  function save(){
+    try {
+      localStorage.setItem(KEY, JSON.stringify({
+        subject: state.subject, period: state.period, nodes: state.nodes, edges: state.edges, seq: state.seq
+      }));
+    } catch (err) { /* storage unavailable */ }
+  }
+
+  function load(){
+    var raw = null;
+    try { raw = localStorage.getItem(KEY); } catch (err) { return; }
+    if (!raw) return;
+    var data;
+    try { data = JSON.parse(raw); } catch (err) { return; }
+    if (!data || !Array.isArray(data.nodes) || !Array.isArray(data.edges)) return;
+    state.subject = typeof data.subject === 'string' ? data.subject : '';
+    state.period = typeof data.period === 'string' ? data.period : '';
+    state.nodes = data.nodes.filter(function(n){
+      return n && typeof n.id === 'string' && typeof n.x === 'number' && typeof n.y === 'number';
+    }).map(function(n){
+      return { id: n.id, label: String(n.label || 'Untitled'), kind: n.kind || 'org', source: typeof n.source === 'string' ? n.source : '', x: n.x, y: n.y };
+    });
+    state.edges = data.edges.filter(function(e){
+      return e && typeof e.id === 'string' && getNode(e.a) && getNode(e.b);
+    }).map(function(e){
+      return { id: e.id, a: e.a, b: e.b, label: typeof e.label === 'string' ? e.label : '', style: e.style === 'dashed' ? 'dashed' : 'solid', arrow: e.arrow || 'forward', bow: typeof e.bow === 'number' ? e.bow : 1 };
+    });
+    state.seq = typeof data.seq === 'number' && data.seq > 1 ? data.seq : 1;
+  }
+
+  /* pointer */
+  function toPoint(event){
+    if (svg.getScreenCTM && svg.createSVGPoint){
+      var matrix = svg.getScreenCTM();
+      if (matrix){
+        var point = svg.createSVGPoint();
+        point.x = event.clientX; point.y = event.clientY;
+        var local = point.matrixTransform(matrix.inverse());
+        return { x: local.x, y: local.y };
+      }
+    }
+    var rect = svg.getBoundingClientRect();
+    if (!rect.width || !rect.height) return null;
+    var box = svg.viewBox.baseVal;
+    return {
+      x: box.x + ((event.clientX - rect.left) / rect.width) * box.width,
+      y: box.y + ((event.clientY - rect.top) / rect.height) * box.height
+    };
+  }
+
+  function handleConnect(id){
+    if (!ui.pend){
+      ui.pend = id;
+      ui.sel = { type: 'node', id: id };
+      render(); buildSelection();
+      setHint(HINTS.pending);
+      return;
+    }
+    if (ui.pend === id){
+      ui.pend = null;
+      render(); buildSelection();
+      setHint(HINTS.connect);
+      return;
+    }
+    var from = ui.pend;
+    ui.pend = null;
+    createEdge(from, id);
+    setHint('Line added. Write the verb — and keep the line solid only if a document states it.');
+  }
+
+  svg.addEventListener('pointerdown', function(event){
+    var target = event.target;
+    var nodeEl = target.closest ? target.closest('.node') : null;
+    if (nodeEl){
+      var nodeId = nodeEl.getAttribute('data-node');
+      if (ui.mode === 'connect'){ handleConnect(nodeId); return; }
+      selectNode(nodeId);
+      var node = getNode(nodeId);
+      var point = node ? toPoint(event) : null;
+      if (node && point){
+        ui.drag = { id: nodeId, dx: node.x - point.x, dy: node.y - point.y };
+        try { svg.setPointerCapture(event.pointerId); } catch (err) {}
+      }
+      return;
+    }
+    var edgeEl = target.closest ? target.closest('.edge') : null;
+    if (edgeEl){ selectEdge(edgeEl.getAttribute('data-edge')); return; }
+    ui.pend = null; ui.sel = null;
+    render(); buildSelection();
+  });
+
+  svg.addEventListener('pointermove', function(event){
+    if (!ui.drag) return;
+    var node = getNode(ui.drag.id);
+    var point = toPoint(event);
+    if (!node || !point) return;
+    node.x = clamp(point.x + ui.drag.dx, 40, W - 40);
+    node.y = clamp(point.y + ui.drag.dy, 96, H - 40);
+    render();
+  });
+
+  function endDrag(event){
+    if (!ui.drag) return;
+    ui.drag = null;
+    try { svg.releasePointerCapture(event.pointerId); } catch (err) {}
+    updateReading();
+  }
+  svg.addEventListener('pointerup', endDrag);
+  svg.addEventListener('pointercancel', endDrag);
+
+  document.addEventListener('keydown', function(event){
+    var tag = (event.target.tagName || '').toUpperCase();
+    if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+    if (event.key === 'Escape'){
+      ui.pend = null; ui.sel = null;
+      render(); buildSelection();
+      setHint(HINTS.move);
+      return;
+    }
+    if ((event.key === 'Backspace' || event.key === 'Delete') && ui.sel){
+      event.preventDefault();
+      if (ui.sel.type === 'node') removeNode(ui.sel.id); else removeEdge(ui.sel.id);
+    }
+  });
+
+  /* toolbar */
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-mode]'), function(button){
+    button.addEventListener('click', function(){
+      ui.mode = button.getAttribute('data-mode');
+      if (ui.mode === 'move') ui.pend = null;
+      Array.prototype.forEach.call(document.querySelectorAll('.chip[data-mode]'), function(other){
+        other.classList.toggle('is-active', other.getAttribute('data-mode') === ui.mode);
+      });
+      svg.classList.toggle('is-connecting', ui.mode === 'connect');
+      setHint(ui.mode === 'connect' ? HINTS.connect : HINTS.move);
+      render(); buildSelection();
+    });
+  });
+
+  function applyZoom(){
+    var zoom = ZOOMS[ui.zi];
+    var width = W / zoom, height = H / zoom;
+    svg.setAttribute('viewBox', round((W - width) / 2) + ' ' + round((H - height) / 2) + ' ' + round(width) + ' ' + round(height));
+    var level = document.getElementById('zoom-level');
+    if (level) level.textContent = zoom.toFixed(1) + '×';
+  }
+  document.getElementById('zoom-in').addEventListener('click', function(){
+    if (ui.zi < ZOOMS.length - 1){ ui.zi++; applyZoom(); }
+  });
+  document.getElementById('zoom-out').addEventListener('click', function(){
+    if (ui.zi > 0){ ui.zi--; applyZoom(); }
+  });
+
+  /* forms */
+  Array.prototype.forEach.call(document.querySelectorAll('.chip[data-prompt]'), function(button){
+    button.addEventListener('click', function(){
+      var prompt = button.getAttribute('data-prompt');
+      subjectEl.value = prompt;
+      state.subject = prompt;
+      render(); buildReading(); save();
+      subjectEl.focus(); subjectEl.select();
+      setHint('Now make it specific: which building, whose company, whose street? A vague subject produces a vague drawing.');
+    });
+  });
+
+  subjectEl.addEventListener('input', function(){
+    state.subject = subjectEl.value;
+    titleEl.textContent = state.subject || 'Untitled study';
+    buildReading(); save();
+  });
+  periodEl.addEventListener('input', function(){
+    state.period = periodEl.value;
+    subEl.textContent = state.period || '';
+    buildReading(); save();
+  });
+
+  document.getElementById('node-form').addEventListener('submit', function(event){
+    event.preventDefault();
+    var nameField = document.getElementById('node-name');
+    var kindField = document.getElementById('node-kind');
+    var sourceField = document.getElementById('node-source');
+    var name = nameField.value.trim();
+    if (!name){ nameField.focus(); return; }
+    addNode(name, kindField.value, sourceField.value.trim());
+    nameField.value = ''; sourceField.value = '';
+    nameField.focus();
+    setHint('Added. Give the new actor at least one line, or take it off the sheet.');
+  });
+
+  listEl.addEventListener('click', function(event){
+    var item = event.target.closest ? event.target.closest('li[data-pick]') : null;
+    if (item) selectNode(item.getAttribute('data-pick'));
+  });
+
+  function loadPreset(key){
+    var preset = PRESETS[key];
+    if (!preset) return;
+    if (state.nodes.length && !window.confirm('Replace your sheet with this starter?')) return;
+    state.nodes = []; state.edges = []; state.seq = 1;
+    state.subject = preset.subject; state.period = preset.period;
+    subjectEl.value = preset.subject; periodEl.value = preset.period;
+    preset.nodes.forEach(function(item, index){
+      var position = preset.positions[index] || [200, 200];
+      state.nodes.push({ id: 'n' + (state.seq++), label: item[0], kind: item[1], source: '', x: position[0], y: position[1] });
+    });
+    preset.edges.forEach(function(item){
+      state.edges.push({
+        id: 'e' + (state.seq++), a: state.nodes[item[0]].id, b: state.nodes[item[1]].id,
+        label: item[2], style: item[3] || 'solid', arrow: item[4] || 'forward', bow: 1
+      });
+    });
+    ui.sel = null; ui.pend = null;
+    render(); buildSelection(); buildList(); updateReading();
+    setHint('A starter sheet. Now do the work it cannot do for you: replace every line you cannot source with a better one.');
+  }
+
+  presetEl.addEventListener('change', function(){
+    var key = presetEl.value;
+    presetEl.value = '';
+    if (key) loadPreset(key);
+  });
+
+  document.getElementById('clear-sheet').addEventListener('click', function(){
+    if (!state.nodes.length && !state.edges.length) return;
+    if (!window.confirm('Clear everything on the sheet?')) return;
+    state.nodes = []; state.edges = []; state.seq = 1;
+    state.subject = ''; state.period = '';
+    subjectEl.value = ''; periodEl.value = '';
+    ui.sel = null; ui.pend = null;
+    render(); buildSelection(); buildList(); updateReading();
+    setHint('A blank sheet. Start with something ordinary.');
+  });
+
+  /* caption & export */
+  function flashCopy(message){
+    if (!copyEl) return;
+    var original = copyEl.textContent;
+    copyEl.textContent = message;
+    setTimeout(function(){ copyEl.textContent = original; }, 1600);
+  }
+  function fallbackCopy(text){
+    var area = document.createElement('textarea');
+    area.value = text;
+    area.setAttribute('readonly', 'readonly');
+    area.style.position = 'fixed';
+    area.style.left = '-9999px';
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+    document.body.removeChild(area);
+    flashCopy(ok ? 'Copied' : 'Select the caption above');
+  }
+  if (copyEl){
+    copyEl.addEventListener('click', function(){
+      var captionEl = document.getElementById('caption-text');
+      var text = captionEl ? captionEl.textContent : '';
+      if (!text) return;
+      if (navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ flashCopy('Copied'); }, function(){ fallbackCopy(text); });
+      } else {
+        fallbackCopy(text);
+      }
+    });
+  }
+
+  document.getElementById('export-svg').addEventListener('click', function(){
+    try {
+      var clone = svg.cloneNode(true);
+      clone.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
+      clone.setAttribute('width', '1000');
+      clone.setAttribute('height', '700');
+      clone.setAttribute('viewBox', '0 0 1000 700');
+      var data = new XMLSerializer().serializeToString(clone);
+      var blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + data], { type: 'image/svg+xml;charset=utf-8' });
+      var url = URL.createObjectURL(blob);
+      var link = document.createElement('a');
+      link.href = url;
+      link.download = slug(state.subject || 'lombardi-study') + '.svg';
+      document.body.appendChild(link);
+      link.click();
+      document.body.removeChild(link);
+      setTimeout(function(){ URL.revokeObjectURL(url); }, 3000);
+      setHint('Exported. The file carries its own styles; open it in a browser or a drawing program.');
+    } catch (err) {
+      setHint('This browser would not save the file. Try again, or copy the caption instead.');
+    }
+  });
+
+  /* start */
+  load();
+  subjectEl.value = state.subject;
+  periodEl.value = state.period;
+  render();
+  buildList();
+  buildSelection();
+  buildReading();
+  applyZoom();
+  setHint(HINTS.move);
+})();
+</script>
+
+</body>
+</html>

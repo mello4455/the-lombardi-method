@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dispatches — The Lombardi Method</title>
+<meta name="description" content="Notes from the notebook on research-based drawing: index cards, red annotations, curved lines, the ethics of the line, and ordinary subjects.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Archivo:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="shell">
+    <div class="masthead__inner">
+      <a class="masthead__mark" href="index.html"><b>The Lombardi Method</b> <span>Journal</span></a>
+      <div class="masthead__est">An education in seeing connections</div>
+    </div>
+    <nav class="nav" aria-label="Sections">
+      <a href="index.html">Cover</a>
+      <a href="method.html">The Method</a>
+      <a href="case-study.html">Case Study</a>
+      <a href="workshop.html">Workshop</a>
+      <a href="blog.html" aria-current="page">Dispatches</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <div class="shell post-head">
+    <p class="label label--rust">Dispatches · The notebook</p>
+    <h1 style="max-width: 22ch;">Notes on looking, filing and drawing</h1>
+    <div class="post-meta">
+      <span>Five entries</span>
+      <span>Updated March</span>
+      <span>Reading time 27 min in all</span>
+    </div>
+  </div>
+
+  <section class="shell section" style="padding-top: 22px;">
+    <div class="two-col">
+      <div class="prose" style="max-width: 60ch;">
+        <p>Short essays on the practice rather than the artist: how to keep an archive, how to grade certainty with a line, how to read a curve, and where a drawing has to stop and let a sentence take over. Each one can be done at a table with paper.</p>
+      </div>
+      <div class="margin-note">
+        <p><span class="label">How to use these</span>Read one, then do the exercise at the end of it before reading the next. The method is learned by hand, and reading about it is only the introduction.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="shell section" style="padding-top: 10px;">
+    <div id="dispatch-list"></div>
+    <noscript>
+      <p class="prose">The archive is rendered with a small script. With scripts turned off, the dispatches are in <code>js/posts.js</code>.</p>
+    </noscript>
+  </section>
+
+  <div class="shell">
+    <div class="callout">
+      <p>Everything in the notebook comes from the same premise: <em>a drawing is an argument made of citations.</em></p>
+      <a class="btn btn--rust" href="workshop.html">Build one</a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="colophon shell">
+  <div>
+    <h2>About this journal</h2>
+    <p>An independent, non-commercial study project on research-based drawing, built after the practice of Mark Lombardi (1951–2000). Not affiliated with the artist's estate or any museum.</p>
+  </div>
+  <div>
+    <h2>Sources</h2>
+    <p>Facts about Lombardi's life and work follow Robert Hobbs and Judith Richards, <em>Mark Lombardi: Global Networks</em> (Independent Curators International, 2003), and published obituaries and reviews. See the <a href="case-study.html#sources">source note</a>.</p>
+  </div>
+  <div>
+    <h2>Colophon</h2>
+    <p>Set in Spectral and Archivo. Drawn in SVG. No analytics, no cookies, no accounts.</p>
+  </div>
+</footer>
+
+<script src="js/posts.js"></script>
+<script>
+(function () {
+  var list = document.getElementById('dispatch-list');
+  if (!list || typeof POSTS === 'undefined') return;
+  list.innerHTML = POSTS.map(function (post) {
+    return '<a class="dispatch" href="post.html?id=' + encodeURIComponent(post.id) + '">' +
+      '<div class="dispatch__meta"><b>' + post.kicker + '</b><br>' + post.date + '<br>' + post.read + '</div>' +
+      '<div>' +
+        '<h3>' + post.title + '</h3>' +
+        '<p>' + post.excerpt + '</p>' +
+        '<span class="dispatch__more">Read the dispatch</span>' +
+      '</div>' +
+    '</a>';
+  }).join('');
+})();
+</script>
+
+</body>
+</html>
